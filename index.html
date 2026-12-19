@@ -1,0 +1,726 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="물치모아" />
+  <meta name="theme-color" content="#2563eb" />
+  <title>물치모아 (PT-MOA) | 물리치료사 채용 통합</title>
+  <style>
+    :root {
+      --primary: #2563eb;
+      --primary-dark: #1d4ed8;
+      --primary-soft: #eff6ff;
+      --accent: #f97316;
+      --bg: #f3f5f9;
+      --card: #ffffff;
+      --text: #111827;
+      --sub: #6b7280;
+      --border: #e5e7eb;
+      --radius: 14px;
+    }
+    * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Pretendard", "Malgun Gothic", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      padding-bottom: 76px;
+    }
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: #fff;
+      border-bottom: 1px solid var(--border);
+    }
+    .header-top {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 12px 16px 8px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-weight: 800;
+      font-size: 19px;
+      color: var(--primary);
+      letter-spacing: -0.5px;
+    }
+    .logo span.badge {
+      font-size: 11px;
+      font-weight: 700;
+      background: var(--primary-soft);
+      color: var(--primary);
+      padding: 2px 7px;
+      border-radius: 999px;
+    }
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .icon-btn {
+      border: 1px solid var(--border);
+      background: #fff;
+      color: var(--text);
+      border-radius: 10px;
+      padding: 7px 10px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .icon-btn.primary {
+      background: var(--primary);
+      color: #fff;
+      border-color: var(--primary);
+    }
+    .search-wrap {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 4px 16px 12px;
+    }
+    .search-box {
+      display: flex;
+      align-items: center;
+      background: #f3f4f6;
+      border-radius: 12px;
+      padding: 0 12px;
+      border: 1px solid transparent;
+    }
+    .search-box:focus-within {
+      background: #fff;
+      border-color: var(--primary);
+    }
+    .search-box input {
+      width: 100%;
+      border: none;
+      background: transparent;
+      padding: 10px 8px;
+      font-size: 14px;
+      outline: none;
+      color: var(--text);
+    }
+    .sync-bar {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 6px 16px;
+      background: #f8fafc;
+      border-top: 1px solid #f1f5f9;
+      font-size: 12px;
+      color: var(--sub);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .sync-dot {
+      display: inline-block;
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: #10b981;
+      margin-right: 5px;
+    }
+    .sync-dot.fallback { background: #f59e0b; }
+
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 12px 14px 24px;
+    }
+    .filter-card {
+      background: var(--card);
+      border-radius: var(--radius);
+      padding: 12px;
+      margin-bottom: 12px;
+      border: 1px solid var(--border);
+    }
+    .filter-row {
+      display: flex;
+      gap: 6px;
+      overflow-x: auto;
+      padding-bottom: 6px;
+      scrollbar-width: none;
+    }
+    .filter-row::-webkit-scrollbar { display: none; }
+    .filter-row + .filter-row { margin-top: 6px; }
+    .chip {
+      flex: 0 0 auto;
+      border: 1px solid var(--border);
+      background: #fff;
+      color: #374151;
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 12.5px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .chip.active {
+      background: var(--primary);
+      color: #fff;
+      border-color: var(--primary);
+    }
+    .chip.cond.active {
+      background: #111827;
+      border-color: #111827;
+    }
+    .list-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin: 10px 2px;
+      font-size: 13px;
+      color: var(--sub);
+    }
+    .list-meta strong { color: var(--primary); }
+    .sort-select {
+      border: 1px solid var(--border);
+      background: #fff;
+      border-radius: 8px;
+      padding: 5px 8px;
+      font-size: 12.5px;
+      color: var(--text);
+    }
+
+    .job-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .job-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 14px;
+      cursor: pointer;
+      transition: transform 0.1s ease;
+    }
+    .job-card:active { transform: scale(0.99); }
+    .card-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 6px;
+    }
+    .badges {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+      flex-wrap: wrap;
+    }
+    .src-badge {
+      font-size: 11px;
+      font-weight: 700;
+      padding: 2px 7px;
+      border-radius: 6px;
+      background: #e5e7eb;
+      color: #374151;
+    }
+    .src-사람인 { background: #dbeafe; color: #1d4ed8; }
+    .src-메디잡 { background: #dcfce7; color: #15803d; }
+    .src-고용24 { background: #e0e7ff; color: #3730a3; }
+    .src-알바천국 { background: #fef3c7; color: #b45309; }
+    .src-물치협 { background: #f3e8ff; color: #7e22ce; }
+    .src-네이버카페 { background: #d1fae5; color: #047857; }
+    .src-직접추가 { background: #ffedd5; color: #c2410c; }
+
+    .status-pill {
+      font-size: 11px;
+      font-weight: 700;
+      padding: 2px 7px;
+      border-radius: 6px;
+      background: #fef2f2;
+      color: #dc2626;
+    }
+    .status-관심 { background: #fef9c3; color: #a16207; }
+    .status-서류지원 { background: #dbeafe; color: #1d4ed8; }
+    .status-면접예정 { background: #ede9fe; color: #6d28d9; }
+    .status-합격 { background: #dcfce7; color: #15803d; }
+    .status-불합격 { background: #f3f4f6; color: #6b7280; }
+
+    .dday {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--accent);
+      white-space: nowrap;
+    }
+    .hospital {
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--sub);
+      margin-bottom: 3px;
+    }
+    .title {
+      font-size: 15.5px;
+      font-weight: 700;
+      color: var(--text);
+      line-height: 1.38;
+      margin-bottom: 8px;
+    }
+    .info-line {
+      font-size: 13px;
+      color: #374151;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px 12px;
+      margin-bottom: 8px;
+    }
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 5px;
+    }
+    .tag {
+      font-size: 11.5px;
+      background: #f3f4f6;
+      color: #4b5563;
+      padding: 3px 8px;
+      border-radius: 6px;
+    }
+
+    .empty {
+      text-align: center;
+      padding: 48px 16px;
+      color: var(--sub);
+      background: #fff;
+      border-radius: var(--radius);
+      border: 1px solid var(--border);
+    }
+
+    .site-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+    }
+    .site-card {
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 16px 14px;
+      text-decoration: none;
+      color: var(--text);
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+    .site-card strong { font-size: 15px; }
+    .site-card span { font-size: 12px; color: var(--sub); line-height: 1.4; }
+
+    .backup-bar {
+      display: flex;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+    .backup-bar button {
+      flex: 1;
+      padding: 10px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: #fff;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    nav.bottom-nav {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      background: #fff;
+      border-top: 1px solid var(--border);
+      display: flex;
+      justify-content: space-around;
+      padding: 8px 0 calc(8px + env(safe-area-inset-bottom));
+      z-index: 60;
+    }
+    .nav-btn {
+      background: none;
+      border: none;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 3px;
+      font-size: 11.5px;
+      font-weight: 600;
+      color: var(--sub);
+      cursor: pointer;
+      padding: 2px 14px;
+    }
+    .nav-btn.active { color: var(--primary); }
+    .nav-btn .ico { font-size: 19px; }
+
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(0,0,0,0.5);
+      display: none;
+      align-items: flex-end;
+      justify-content: center;
+      z-index: 100;
+    }
+    .modal-backdrop.open { display: flex; }
+    .modal {
+      background: #fff;
+      width: 100%;
+      max-width: 600px;
+      max-height: 88vh;
+      overflow-y: auto;
+      border-radius: 20px 20px 0 0;
+      padding: 20px 18px calc(20px + env(safe-area-inset-bottom));
+    }
+    .modal-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 12px;
+      margin-bottom: 12px;
+    }
+    .close-btn {
+      border: none;
+      background: #f3f4f6;
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      font-size: 18px;
+      cursor: pointer;
+      flex-shrink: 0;
+    }
+    .detail-box {
+      background: #f8fafc;
+      border-radius: 12px;
+      padding: 12px;
+      font-size: 13.5px;
+      line-height: 1.65;
+      margin-bottom: 14px;
+    }
+    .status-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin: 8px 0 14px;
+    }
+    .status-btn {
+      border: 1px solid var(--border);
+      background: #fff;
+      padding: 7px 12px;
+      border-radius: 999px;
+      font-size: 12.5px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .status-btn.selected {
+      background: var(--primary);
+      color: #fff;
+      border-color: var(--primary);
+    }
+    .field-label {
+      display: block;
+      font-size: 12.5px;
+      font-weight: 700;
+      color: #374151;
+      margin: 10px 0 5px;
+    }
+    textarea, .form-input, .form-select {
+      width: 100%;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 10px 12px;
+      font-size: 14px;
+      font-family: inherit;
+      outline: none;
+    }
+    textarea:focus, .form-input:focus { border-color: var(--primary); }
+    .modal-actions {
+      display: flex;
+      gap: 8px;
+      margin-top: 16px;
+    }
+    .btn-full {
+      flex: 1;
+      padding: 13px;
+      border-radius: 12px;
+      border: none;
+      font-size: 15px;
+      font-weight: 700;
+      cursor: pointer;
+      text-align: center;
+      text-decoration: none;
+    }
+    .btn-primary { background: var(--primary); color: #fff; }
+    .btn-danger { background: #fee2e2; color: #dc2626; flex: 0 0 auto; padding: 13px 16px; }
+    .hidden { display: none !important; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="header-top">
+      <div class="logo">물치모아 <span class="badge">PT-MOA</span></div>
+      <div class="header-actions">
+        <button class="icon-btn" id="refreshBtn" title="공고 새로고침">↻ 갱신</button>
+        <button class="icon-btn primary" id="openAddBtn">+ 추가</button>
+      </div>
+    </div>
+    <div class="search-wrap" id="searchWrap">
+      <div class="search-box">
+        <span>🔍</span>
+        <input type="text" id="searchInput" placeholder="병원명, 지역(수원/노원), 신경계, 신입 등 검색" />
+      </div>
+    </div>
+    <div class="sync-bar">
+      <span id="syncStatus"><span class="sync-dot fallback"></span>초기 데이터 표시 중</span>
+      <span id="jobCountBadge">0건</span>
+    </div>
+  </header>
+
+  <main>
+    <!-- 탭 1: 전체 공고 -->
+    <section id="tab-all">
+      <div class="filter-card">
+        <div class="filter-row" id="regionFilters"></div>
+        <div class="filter-row" id="fieldFilters"></div>
+        <div class="filter-row" id="condFilters"></div>
+        <div class="filter-row" id="sourceFilters"></div>
+      </div>
+      <div class="list-meta">
+        <span>검색 결과 <strong id="filteredCount">0</strong>건</span>
+        <select class="sort-select" id="sortSelect">
+          <option value="latest">최신순</option>
+          <option value="dday">마감임박순</option>
+        </select>
+      </div>
+      <div class="job-list" id="jobList"></div>
+    </section>
+
+    <!-- 탭 2: 내 지원관리 -->
+    <section id="tab-saved" class="hidden">
+      <div class="backup-bar">
+        <button id="exportBtn">💾 기록 백업(JSON)</button>
+        <button id="importBtn">📂 백업 불러오기</button>
+        <input type="file" id="importFile" accept=".json" class="hidden" />
+      </div>
+      <div class="filter-card">
+        <div class="filter-row" id="savedStatusFilters"></div>
+      </div>
+      <div class="job-list" id="savedList"></div>
+    </section>
+
+    <!-- 탭 3: 구인 사이트 모음 -->
+    <section id="tab-sites" class="hidden">
+      <div class="site-grid">
+        <a class="site-card" href="https://www.medijob.cc/" target="_blank" rel="noopener">
+          <strong>메디잡</strong>
+          <span>병원·의원 물리치료사 채용 공고 최다</span>
+        </a>
+        <a class="site-card" href="https://www.kpta.co.kr/" target="_blank" rel="noopener">
+          <strong>대한물리치료사협회</strong>
+          <span>협회 공식 구인·구직 게시판</span>
+        </a>
+        <a class="site-card" href="https://www.saramin.co.kr/zf_user/search?searchword=%EB%AC%BC%EB%A6%AC%EC%B9%98%EB%A3%8C%EC%82%AC" target="_blank" rel="noopener">
+          <strong>사람인</strong>
+          <span>재활병원·종합병원·정규직 공고</span>
+        </a>
+        <a class="site-card" href="https://www.jobkorea.co.kr/Search/?stext=%EB%AC%BC%EB%A6%AC%EC%B9%98%EB%A3%8C%EC%82%AC" target="_blank" rel="noopener">
+          <strong>잡코리아</strong>
+          <span>신입·경력 물리치료사 채용 검색</span>
+        </a>
+        <a class="site-card" href="https://www.work24.go.kr/" target="_blank" rel="noopener">
+          <strong>고용24 (워크넷)</strong>
+          <span>공공·복지관·보건소·병원 공고</span>
+        </a>
+        <a class="site-card" href="https://www.alba.co.kr/search/Search?wsSrchWord=%EB%AC%BC%EB%A6%AC%EC%B9%98%EB%A3%8C%EC%82%AC" target="_blank" rel="noopener">
+          <strong>알바천국</strong>
+          <span>단기·파트·주간보호센터 채용</span>
+        </a>
+        <a class="site-card" href="https://m.search.naver.com/search.naver?where=m_article&query=%EB%AC%BC%EB%A6%AC%EC%B9%98%EB%A3%8C%EC%82%AC+%EC%B1%84%EC%9A%A9" target="_blank" rel="noopener">
+          <strong>네이버 카페 검색</strong>
+          <span>공개 카페 최신 구인글 모아보기</span>
+        </a>
+        <a class="site-card" href="https://www.albamon.com/total-search?keyword=%EB%AC%BC%EB%A6%AC%EC%B9%98%EB%A3%8C%EC%82%AC" target="_blank" rel="noopener">
+          <strong>알바몬</strong>
+          <span>물리치료사·도수·보조 단기 공고</span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <nav class="bottom-nav">
+    <button class="nav-btn active" data-tab="all"><span class="ico">📋</span>공고목록</button>
+    <button class="nav-btn" data-tab="saved"><span class="ico">⭐</span>지원관리</button>
+    <button class="nav-btn" data-tab="sites"><span class="ico">🌐</span>구인사이트</button>
+  </nav>
+
+  <!-- 상세 보기 모달 -->
+  <div class="modal-backdrop" id="detailModal">
+    <div class="modal">
+      <div class="modal-header">
+        <div>
+          <div class="badges" id="mBadges"></div>
+          <div class="hospital" id="mHospital" style="margin-top:6px;"></div>
+          <h3 id="mTitle" style="margin:4px 0 0; font-size:17px; line-height:1.4;"></h3>
+        </div>
+        <button class="close-btn" id="closeDetailBtn">×</button>
+      </div>
+      <div class="detail-box" id="mInfo"></div>
+      <label class="field-label">내 지원 상태</label>
+      <div class="status-group" id="mStatusGroup"></div>
+      <label class="field-label" for="mMemo">나만의 메모 (자동 저장)</label>
+      <textarea id="mMemo" rows="3" placeholder="예: 써티 지원 여부 확인, 출퇴근 35분, 면접 예상 질문 등"></textarea>
+      <div class="modal-actions">
+        <a id="mLink" class="btn-full btn-primary" href="#" target="_blank" rel="noopener">원본 공고 보기 ↗</a>
+        <button id="mDeleteBtn" class="btn-full btn-danger hidden">삭제</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- 공고 직접 추가 모달 -->
+  <div class="modal-backdrop" id="addModal">
+    <div class="modal">
+      <div class="modal-header">
+        <h3 style="margin:0; font-size:17px;">공고 직접 추가 (네이버 카페 등)</h3>
+        <button class="close-btn" id="closeAddBtn">×</button>
+      </div>
+      <form id="addForm">
+        <label class="field-label">병원 / 기관명 *</label>
+        <input class="form-input" name="hospital" required placeholder="예: 수원센텀병원" />
+        <label class="field-label">공고 제목 *</label>
+        <input class="form-input" name="title" required placeholder="예: 신경계 물리치료사 신입/경력 채용" />
+        <label class="field-label">지역 *</label>
+        <input class="form-input" name="region" required placeholder="예: 경기 수원시 권선구" />
+        <label class="field-label">진료 분야</label>
+        <select class="form-select" name="field">
+          <option value="신경계">신경계</option>
+          <option value="근골격계">근골격계</option>
+          <option value="도수">도수치료</option>
+          <option value="소아">소아재활</option>
+          <option value="스포츠">스포츠재활</option>
+          <option value="요양/센터">요양/데이케어</option>
+        </select>
+        <label class="field-label">출처</label>
+        <select class="form-select" name="source">
+          <option value="네이버카페">네이버카페</option>
+          <option value="메디잡">메디잡</option>
+          <option value="물치협">물치협</option>
+          <option value="사람인">사람인</option>
+          <option value="직접추가">직접추가</option>
+        </select>
+        <label class="field-label">급여 / 핵심 조건</label>
+        <input class="form-input" name="salary" placeholder="예: 연봉 3,400만원 / 주5일 / 교육비지원" />
+        <label class="field-label">태그 (쉼표로 구분)</label>
+        <input class="form-input" name="tags" placeholder="예: 신입가능, 주5일, 교육비지원" />
+        <label class="field-label">원본 링크 (URL)</label>
+        <input class="form-input" name="url" type="url" placeholder="https://cafe.naver.com/..." />
+        <div class="modal-actions">
+          <button type="submit" class="btn-full btn-primary">저장하기</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script>
+    const FALLBACK_JOBS = [
+      { id: "init-1", source: "사람인", hospital: "서울재활병원", title: "신경계 물리치료사(성인/소아) 정규직 채용", region: "서울 은평구", field: "신경계", scale: "재활병원", salary: "회사내규 (교육비지원)", career: "신입·경력", workType: "주5일", tags: ["신입가능", "신경계", "주5일", "교육비지원"], dday: "상시채용", date: "2026-12-20", url: "https://www.saramin.co.kr/zf_user/search?searchword=%EC%84%9C%EC%9A%B8%EC%9E%AC%ED%99%9C%EB%B3%91%EC%9B%90+%EB%AC%BC%EB%A6%AC%EC%B9%98%EB%A3%8C%EC%82%AC" },
+      { id: "init-2", source: "사람인", hospital: "러스크서울병원", title: "신경계 재활 물리치료사 신입 및 경력직 모집", region: "서울 중랑구", field: "신경계", scale: "재활병원", salary: "면접 후 결정", career: "신입·경력", workType: "주5일", tags: ["신입가능", "신경계", "주5일", "교육비지원"], dday: "상시채용", date: "2026-12-20", url: "https://www.saramin.co.kr/zf_user/search?searchword=%EB%9F%AC%EC%8A%A4%ED%81%AC%EC%84%9C%EC%9A%B8%EB%B3%91%EC%9B%90+%EB%AC%BC%EB%A6%AC%EC%B9%98%EB%A3%8C%EC%82%AC" },
+      { id: "init-3", source: "메디잡", hospital: "강동삼성재활의학과병원", title: "운동치료실 신경계 물리치료사 채용 (써티 우대·신입가능)", region: "서울 강동구", field: "신경계", scale: "재활병원", salary: "연봉 협의 (보수교육 지원)", career: "신입·경력", workType: "주5일", tags: ["신입가능", "신경계", "주5일", "교육비지원"], dday: "채용시", date: "2026-12-19", url: "https://www.medijob.cc/" },
+      { id: "init-4", source: "사람인", hospital: "예담재활의학과의원", title: "정형·도수·물리치료사 정규직 모집 (인센티브 별도)", region: "경기 수원시", field: "도수", scale: "의원", salary: "연봉 3,600만~ + 인센티브", career: "경력무관", workType: "주5일", tags: ["신입가능", "도수", "인센티브"], dday: "채용시", date: "2026-12-19", url: "https://www.saramin.co.kr/zf_user/search?searchword=%EC%88%98%EC%9B%90+%EB%AC%BC%EB%A6%AC%EC%B9%98%EB%A3%8C%EC%82%AC" },
+      { id: "init-5", source: "고용24", hospital: "봄날애재활주간보호센터", title: "주간보호센터 물리치료사(기능회복훈련) 채용", region: "경기 수원시", field: "요양/센터", scale: "요양/센터", salary: "월 280~310만원", career: "신입·경력", workType: "주5일", tags: ["신입가능", "주5일", "요양/센터"], dday: "D-10", date: "2026-12-18", url: "https://www.work24.go.kr/" },
+      { id: "init-6", source: "알바천국", hospital: "서울종합데이케어센터", title: "어르신 재활 물리치료사 (주5일 / 칼퇴)", region: "서울 노원구", field: "요양/센터", scale: "요양/센터", salary: "협의", career: "신입·경력", workType: "주5일", tags: ["신입가능", "주5일"], dday: "상시채용", date: "2026-12-18", url: "https://www.alba.co.kr/search/Search?wsSrchWord=%EB%AC%BC%EB%A6%AC%EC%B9%98%EB%A3%8C%EC%82%AC" }
+    ];
+
+    const REGIONS = ["전체", "서울", "경기", "수원", "인천", "지방/기타"];
+    const FIELDS = ["전체", "신경계", "근골격계", "도수", "소아", "스포츠", "요양/센터"];
+    const CONDS = ["신입가능", "주5일", "교육비지원", "기숙사", "인센티브"];
+    const SOURCES = ["전체", "사람인", "메디잡", "고용24", "물치협", "알바천국", "네이버카페", "직접추가"];
+    const STATUSES = ["미지정", "관심", "서류지원", "면접예정", "합격", "불합격"];
+
+    const STORAGE_KEY = "pt_moa_user_data_v1";
+    let userData = loadUserData();
+    let remoteJobs = [];
+    let currentTab = "all";
+    let selectedJobId = null;
+
+    const state = {
+      q: "",
+      region: "전체",
+      field: "전체",
+      conds: new Set(),
+      source: "전체",
+      sort: "latest",
+      savedStatus: "전체"
+    };
+
+    function loadUserData() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (raw) {
+          const parsed = JSON.parse(raw);
+          return {
+            statuses: parsed.statuses || {},
+            memos: parsed.memos || {},
+            customJobs: Array.isArray(parsed.customJobs) ? parsed.customJobs : []
+          };
+        }
+      } catch (e) {}
+      return { statuses: {}, memos: {}, customJobs: [] };
+    }
+
+    function saveUserData() {
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(userData));
+    }
+
+    function normalizeJob(item, idx) {
+      const title = item.title || item.name || "제목 없음";
+      const hospital = item.hospital || item.company || item.org || "기관명 확인 필요";
+      const region = item.region || item.location || item.area || "지역 미상";
+      const source = item.source || item.site || "기타";
+      const rawTags = Array.isArray(item.tags)
+        ? item.tags
+        : (typeof item.tags === "string" ? item.tags.split(",").map(s => s.trim()).filter(Boolean) : []);
+      const textBlob = `${title} ${hospital} ${region} ${item.field || ""} ${item.salary || ""} ${rawTags.join(" ")}`;
+      let field = item.field || item.category || "";
+      if (!field) {
+        if (/신경계|재활병원|운동치료|보바스|PNF|NDT/i.test(textBlob)) field = "신경계";
+        else if (/도수|충격파/i.test(textBlob)) field = "도수";
+        else if (/소아/i.test(textBlob)) field = "소아";
+        else if (/스포츠/i.test(textBlob)) field = "스포츠";
+        else if (/요양|주간보호|데이케어|복지관/i.test(textBlob)) field = "요양/센터";
+        else field = "근골격계";
+      }
+      const autoTags = [...rawTags];
+      if (/신입|경력무관|무관/.test(textBlob) && !autoTags.includes("신입가능")) autoTags.push("신입가능");
+      if (/주5일|주 5일/.test(textBlob) && !autoTags.includes("주5일")) autoTags.push("주5일");
+      if (/교육비|학회비|보수교육|써티/.test(textBlob) && !autoTags.includes("교육비지원")) autoTags.push("교육비지원");
+      if (/기숙사|사택/.test(textBlob) && !autoTags.includes("기숙사")) autoTags.push("기숙사");
+      if (/인센티브|인센/.test(textBlob) && !autoTags.includes("인센티브")) autoTags.push("인센티브");
+
+      return {
+        id: item.id || `remote-${idx}-${(item.url || title).slice(-12)}`,
+        source,
+        hospital,
+        title,
+        region,
+        field,
+        scale: item.scale || item.hospitalType || "",
+        salary: item.salary || item.pay || "면접 후 결정",
+        career: item.career || "경력무관",
+        workType: item.workType || "",
+        tags: autoTags.slice(0, 6),
+        dday: item.dday || item.deadline || "상시채용",
+        date: item.date || item.postedAt || item.created_at || "",
+        url: item.url || item.link || "#",
+        isCustom: Boolean(item.isCustom)
+      };
+    }
+
+    async function fetchRemoteJobs() {
+      const syncEl = document.getElementById("syncStatus");
+      syncEl.innerHTML = `<span class="sync-dot fallback"></span>최신 공고 불러오는 중...`;
+      try {
