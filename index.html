@@ -11,7 +11,6 @@
   <style>
     :root {
       --primary: #2563eb;
-      --primary-dark: #1d4ed8;
       --primary-soft: #eff6ff;
       --accent: #f97316;
       --bg: #f3f5f9;
@@ -465,8 +464,8 @@
     <div class="header-top">
       <div class="logo">물치모아 <span class="badge">PT-MOA</span></div>
       <div class="header-actions">
-        <button class="icon-btn" id="refreshBtn" title="공고 새로고침">↻ 갱신</button>
-        <button class="icon-btn primary" id="openAddBtn">+ 추가</button>
+        <button class="icon-btn" id="refreshBtn" type="button">↻ 갱신</button>
+        <button class="icon-btn primary" id="openAddBtn" type="button">+ 추가</button>
       </div>
     </div>
     <div class="search-wrap" id="searchWrap">
@@ -476,13 +475,12 @@
       </div>
     </div>
     <div class="sync-bar">
-      <span id="syncStatus"><span class="sync-dot fallback"></span>초기 데이터 표시 중</span>
+      <span id="syncStatus"><span class="sync-dot fallback"></span>불러오는 중...</span>
       <span id="jobCountBadge">0건</span>
     </div>
   </header>
 
   <main>
-    <!-- 탭 1: 전체 공고 -->
     <section id="tab-all">
       <div class="filter-card">
         <div class="filter-row" id="regionFilters"></div>
@@ -500,11 +498,10 @@
       <div class="job-list" id="jobList"></div>
     </section>
 
-    <!-- 탭 2: 내 지원관리 -->
     <section id="tab-saved" class="hidden">
       <div class="backup-bar">
-        <button id="exportBtn">💾 기록 백업(JSON)</button>
-        <button id="importBtn">📂 백업 불러오기</button>
+        <button id="exportBtn" type="button">💾 기록 백업(JSON)</button>
+        <button id="importBtn" type="button">📂 백업 불러오기</button>
         <input type="file" id="importFile" accept=".json" class="hidden" />
       </div>
       <div class="filter-card">
@@ -513,7 +510,6 @@
       <div class="job-list" id="savedList"></div>
     </section>
 
-    <!-- 탭 3: 구인 사이트 모음 -->
     <section id="tab-sites" class="hidden">
       <div class="site-grid">
         <a class="site-card" href="https://www.medijob.cc/" target="_blank" rel="noopener">
@@ -553,12 +549,11 @@
   </main>
 
   <nav class="bottom-nav">
-    <button class="nav-btn active" data-tab="all"><span class="ico">📋</span>공고목록</button>
-    <button class="nav-btn" data-tab="saved"><span class="ico">⭐</span>지원관리</button>
-    <button class="nav-btn" data-tab="sites"><span class="ico">🌐</span>구인사이트</button>
+    <button class="nav-btn active" data-tab="all" type="button"><span class="ico">📋</span>공고목록</button>
+    <button class="nav-btn" data-tab="saved" type="button"><span class="ico">⭐</span>지원관리</button>
+    <button class="nav-btn" data-tab="sites" type="button"><span class="ico">🌐</span>구인사이트</button>
   </nav>
 
-  <!-- 상세 보기 모달 -->
   <div class="modal-backdrop" id="detailModal">
     <div class="modal">
       <div class="modal-header">
@@ -567,7 +562,7 @@
           <div class="hospital" id="mHospital" style="margin-top:6px;"></div>
           <h3 id="mTitle" style="margin:4px 0 0; font-size:17px; line-height:1.4;"></h3>
         </div>
-        <button class="close-btn" id="closeDetailBtn">×</button>
+        <button class="close-btn" id="closeDetailBtn" type="button">×</button>
       </div>
       <div class="detail-box" id="mInfo"></div>
       <label class="field-label">내 지원 상태</label>
@@ -576,17 +571,16 @@
       <textarea id="mMemo" rows="3" placeholder="예: 써티 지원 여부 확인, 출퇴근 35분, 면접 예상 질문 등"></textarea>
       <div class="modal-actions">
         <a id="mLink" class="btn-full btn-primary" href="#" target="_blank" rel="noopener">원본 공고 보기 ↗</a>
-        <button id="mDeleteBtn" class="btn-full btn-danger hidden">삭제</button>
+        <button id="mDeleteBtn" class="btn-full btn-danger hidden" type="button">삭제</button>
       </div>
     </div>
   </div>
 
-  <!-- 공고 직접 추가 모달 -->
   <div class="modal-backdrop" id="addModal">
     <div class="modal">
       <div class="modal-header">
         <h3 style="margin:0; font-size:17px;">공고 직접 추가 (네이버 카페 등)</h3>
-        <button class="close-btn" id="closeAddBtn">×</button>
+        <button class="close-btn" id="closeAddBtn" type="button">×</button>
       </div>
       <form id="addForm">
         <label class="field-label">병원 / 기관명 *</label>
@@ -626,7 +620,12 @@
   </div>
 
   <script>
-    const FALLBACK_JOBS = [
+    window.onerror = function (msg) {
+      var el = document.getElementById("syncStatus");
+      if (el) el.textContent = "오류 발생: " + msg;
+    };
+
+    var FALLBACK_JOBS = [
       { id: "init-1", source: "사람인", hospital: "서울재활병원", title: "신경계 물리치료사(성인/소아) 정규직 채용", region: "서울 은평구", field: "신경계", scale: "재활병원", salary: "회사내규 (교육비지원)", career: "신입·경력", workType: "주5일", tags: ["신입가능", "신경계", "주5일", "교육비지원"], dday: "상시채용", date: "2026-12-20", url: "https://www.saramin.co.kr/zf_user/search?searchword=%EC%84%9C%EC%9A%B8%EC%9E%AC%ED%99%9C%EB%B3%91%EC%9B%90+%EB%AC%BC%EB%A6%AC%EC%B9%98%EB%A3%8C%EC%82%AC" },
       { id: "init-2", source: "사람인", hospital: "러스크서울병원", title: "신경계 재활 물리치료사 신입 및 경력직 모집", region: "서울 중랑구", field: "신경계", scale: "재활병원", salary: "면접 후 결정", career: "신입·경력", workType: "주5일", tags: ["신입가능", "신경계", "주5일", "교육비지원"], dday: "상시채용", date: "2026-12-20", url: "https://www.saramin.co.kr/zf_user/search?searchword=%EB%9F%AC%EC%8A%A4%ED%81%AC%EC%84%9C%EC%9A%B8%EB%B3%91%EC%9B%90+%EB%AC%BC%EB%A6%AC%EC%B9%98%EB%A3%8C%EC%82%AC" },
       { id: "init-3", source: "메디잡", hospital: "강동삼성재활의학과병원", title: "운동치료실 신경계 물리치료사 채용 (써티 우대·신입가능)", region: "서울 강동구", field: "신경계", scale: "재활병원", salary: "연봉 협의 (보수교육 지원)", career: "신입·경력", workType: "주5일", tags: ["신입가능", "신경계", "주5일", "교육비지원"], dday: "채용시", date: "2026-12-19", url: "https://www.medijob.cc/" },
@@ -635,23 +634,23 @@
       { id: "init-6", source: "알바천국", hospital: "서울종합데이케어센터", title: "어르신 재활 물리치료사 (주5일 / 칼퇴)", region: "서울 노원구", field: "요양/센터", scale: "요양/센터", salary: "협의", career: "신입·경력", workType: "주5일", tags: ["신입가능", "주5일"], dday: "상시채용", date: "2026-12-18", url: "https://www.alba.co.kr/search/Search?wsSrchWord=%EB%AC%BC%EB%A6%AC%EC%B9%98%EB%A3%8C%EC%82%AC" }
     ];
 
-    const REGIONS = ["전체", "서울", "경기", "수원", "인천", "지방/기타"];
-    const FIELDS = ["전체", "신경계", "근골격계", "도수", "소아", "스포츠", "요양/센터"];
-    const CONDS = ["신입가능", "주5일", "교육비지원", "기숙사", "인센티브"];
-    const SOURCES = ["전체", "사람인", "메디잡", "고용24", "물치협", "알바천국", "네이버카페", "직접추가"];
-    const STATUSES = ["미지정", "관심", "서류지원", "면접예정", "합격", "불합격"];
+    var REGIONS = ["전체", "서울", "경기", "수원", "인천", "지방/기타"];
+    var FIELDS = ["전체", "신경계", "근골격계", "도수", "소아", "스포츠", "요양/센터"];
+    var CONDS = ["신입가능", "주5일", "교육비지원", "기숙사", "인센티브"];
+    var SOURCES = ["전체", "사람인", "메디잡", "고용24", "물치협", "알바천국", "네이버카페", "직접추가"];
+    var STATUSES = ["미지정", "관심", "서류지원", "면접예정", "합격", "불합격"];
 
-    const STORAGE_KEY = "pt_moa_user_data_v1";
-    let userData = loadUserData();
-    let remoteJobs = [];
-    let currentTab = "all";
-    let selectedJobId = null;
+    var STORAGE_KEY = "pt_moa_user_data_v1";
+    var userData = loadUserData();
+    var remoteJobs = [];
+    var currentTab = "all";
+    var selectedJobId = null;
 
-    const state = {
+    var state = {
       q: "",
       region: "전체",
       field: "전체",
-      conds: new Set(),
+      conds: [],
       source: "전체",
       sort: "latest",
       savedStatus: "전체"
@@ -659,9 +658,9 @@
 
     function loadUserData() {
       try {
-        const raw = localStorage.getItem(STORAGE_KEY);
+        var raw = localStorage.getItem(STORAGE_KEY);
         if (raw) {
-          const parsed = JSON.parse(raw);
+          var parsed = JSON.parse(raw);
           return {
             statuses: parsed.statuses || {},
             memos: parsed.memos || {},
@@ -673,19 +672,29 @@
     }
 
     function saveUserData() {
-      localStorage.setItem(STORAGE_KEY, JSON.stringify(userData));
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(userData));
+      } catch (e) {}
+    }
+
+    function escapeHtml(str) {
+      return String(str || "")
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
     }
 
     function normalizeJob(item, idx) {
-      const title = item.title || item.name || "제목 없음";
-      const hospital = item.hospital || item.company || item.org || "기관명 확인 필요";
-      const region = item.region || item.location || item.area || "지역 미상";
-      const source = item.source || item.site || "기타";
-      const rawTags = Array.isArray(item.tags)
+      var title = item.title || item.name || "제목 없음";
+      var hospital = item.hospital || item.company || item.org || "기관명 확인 필요";
+      var region = item.region || item.location || item.area || "지역 미상";
+      var source = item.source || item.site || "기타";
+      var rawTags = Array.isArray(item.tags)
         ? item.tags
-        : (typeof item.tags === "string" ? item.tags.split(",").map(s => s.trim()).filter(Boolean) : []);
-      const textBlob = `${title} ${hospital} ${region} ${item.field || ""} ${item.salary || ""} ${rawTags.join(" ")}`;
-      let field = item.field || item.category || "";
+        : (typeof item.tags === "string" ? item.tags.split(",").map(function (s) { return s.trim(); }).filter(Boolean) : []);
+      var textBlob = title + " " + hospital + " " + region + " " + (item.field || "") + " " + (item.salary || "") + " " + rawTags.join(" ");
+      var field = item.field || item.category || "";
       if (!field) {
         if (/신경계|재활병원|운동치료|보바스|PNF|NDT/i.test(textBlob)) field = "신경계";
         else if (/도수|충격파/i.test(textBlob)) field = "도수";
@@ -694,20 +703,20 @@
         else if (/요양|주간보호|데이케어|복지관/i.test(textBlob)) field = "요양/센터";
         else field = "근골격계";
       }
-      const autoTags = [...rawTags];
-      if (/신입|경력무관|무관/.test(textBlob) && !autoTags.includes("신입가능")) autoTags.push("신입가능");
-      if (/주5일|주 5일/.test(textBlob) && !autoTags.includes("주5일")) autoTags.push("주5일");
-      if (/교육비|학회비|보수교육|써티/.test(textBlob) && !autoTags.includes("교육비지원")) autoTags.push("교육비지원");
-      if (/기숙사|사택/.test(textBlob) && !autoTags.includes("기숙사")) autoTags.push("기숙사");
-      if (/인센티브|인센/.test(textBlob) && !autoTags.includes("인센티브")) autoTags.push("인센티브");
+      var autoTags = rawTags.slice();
+      if (/신입|경력무관|무관/.test(textBlob) && autoTags.indexOf("신입가능") === -1) autoTags.push("신입가능");
+      if (/주5일|주 5일/.test(textBlob) && autoTags.indexOf("주5일") === -1) autoTags.push("주5일");
+      if (/교육비|학회비|보수교육|써티/.test(textBlob) && autoTags.indexOf("교육비지원") === -1) autoTags.push("교육비지원");
+      if (/기숙사|사택/.test(textBlob) && autoTags.indexOf("기숙사") === -1) autoTags.push("기숙사");
+      if (/인센티브|인센/.test(textBlob) && autoTags.indexOf("인센티브") === -1) autoTags.push("인센티브");
 
       return {
-        id: item.id || `remote-${idx}-${(item.url || title).slice(-12)}`,
-        source,
-        hospital,
-        title,
-        region,
-        field,
+        id: item.id || ("remote-" + idx + "-" + String(item.url || title).slice(-12)),
+        source: source,
+        hospital: hospital,
+        title: title,
+        region: region,
+        field: field,
         scale: item.scale || item.hospitalType || "",
         salary: item.salary || item.pay || "면접 후 결정",
         career: item.career || "경력무관",
@@ -720,7 +729,331 @@
       };
     }
 
-    async function fetchRemoteJobs() {
-      const syncEl = document.getElementById("syncStatus");
-      syncEl.innerHTML = `<span class="sync-dot fallback"></span>최신 공고 불러오는 중...`;
-      try {
+    function getAllJobs() {
+      var base = remoteJobs.length > 0 ? remoteJobs : FALLBACK_JOBS;
+      return userData.customJobs.concat(base);
+    }
+
+    function ddayScore(dday) {
+      var m = String(dday || "").match(/D-(\d+)/i);
+      if (m) return parseInt(m[1], 10);
+      if (/오늘|마감임박|D-day/i.test(String(dday || ""))) return 0;
+      return 999;
+    }
+
+    function matchesFilters(job) {
+      if (state.q) {
+        var hay = (job.hospital + " " + job.title + " " + job.region + " " + job.field + " " + job.salary + " " + job.source + " " + (job.tags || []).join(" ")).toLowerCase();
+        if (hay.indexOf(state.q.toLowerCase()) === -1) return false;
+      }
+      if (state.region !== "전체") {
+        if (state.region === "지방/기타") {
+          if (/서울|경기|수원|인천/.test(job.region)) return false;
+        } else if (String(job.region || "").indexOf(state.region) === -1) {
+          return false;
+        }
+      }
+      if (state.field !== "전체" && job.field !== state.field) return false;
+      if (state.source !== "전체" && job.source !== state.source) return false;
+      for (var i = 0; i < state.conds.length; i++) {
+        var c = state.conds[i];
+        var blob = job.title + " " + job.salary + " " + job.career + " " + job.workType + " " + (job.tags || []).join(" ");
+        if (blob.indexOf(c) === -1 && (job.tags || []).indexOf(c) === -1) return false;
+      }
+      return true;
+    }
+
+    function renderFilters() {
+      document.getElementById("regionFilters").innerHTML = REGIONS.map(function (r) {
+        return '<button type="button" class="chip ' + (state.region === r ? "active" : "") + '" data-region="' + r + '">' + r + "</button>";
+      }).join("");
+
+      document.getElementById("fieldFilters").innerHTML = FIELDS.map(function (f) {
+        return '<button type="button" class="chip ' + (state.field === f ? "active" : "") + '" data-field="' + f + '">' + f + "</button>";
+      }).join("");
+
+      document.getElementById("condFilters").innerHTML = CONDS.map(function (c) {
+        var active = state.conds.indexOf(c) !== -1;
+        return '<button type="button" class="chip cond ' + (active ? "active" : "") + '" data-cond="' + c + '">#' + c + "</button>";
+      }).join("");
+
+      document.getElementById("sourceFilters").innerHTML = SOURCES.map(function (s) {
+        return '<button type="button" class="chip ' + (state.source === s ? "active" : "") + '" data-source="' + s + '">' + s + "</button>";
+      }).join("");
+
+      var savedOpts = ["전체", "관심", "서류지원", "면접예정", "합격", "불합격"];
+      document.getElementById("savedStatusFilters").innerHTML = savedOpts.map(function (st) {
+        return '<button type="button" class="chip ' + (state.savedStatus === st ? "active" : "") + '" data-saved-status="' + st + '">' + st + "</button>";
+      }).join("");
+    }
+
+    function jobCardHtml(job) {
+      var st = userData.statuses[job.id];
+      var hasMemo = Boolean(String(userData.memos[job.id] || "").trim());
+      var tagsHtml = (job.tags || []).map(function (t) {
+        return '<span class="tag">#' + escapeHtml(t) + "</span>";
+      }).join("");
+
+      return (
+        '<article class="job-card" data-id="' + escapeHtml(job.id) + '">' +
+          '<div class="card-top">' +
+            '<div class="badges">' +
+              '<span class="src-badge src-' + escapeHtml(job.source) + '">' + escapeHtml(job.source) + "</span>" +
+              (st && st !== "미지정" ? '<span class="status-pill status-' + escapeHtml(st) + '">' + escapeHtml(st) + "</span>" : "") +
+              (hasMemo ? '<span class="tag">📝 메모</span>' : "") +
+            "</div>" +
+            '<span class="dday">' + escapeHtml(job.dday || "상시") + "</span>" +
+          "</div>" +
+          '<div class="hospital">' + escapeHtml(job.hospital) + "</div>" +
+          '<div class="title">' + escapeHtml(job.title) + "</div>" +
+          '<div class="info-line">' +
+            "<span>📍 " + escapeHtml(job.region) + "</span>" +
+            "<span>💰 " + escapeHtml(job.salary) + "</span>" +
+          "</div>" +
+          '<div class="tags">' +
+            '<span class="tag">#' + escapeHtml(job.field) + "</span>" +
+            tagsHtml +
+          "</div>" +
+        "</article>"
+      );
+    }
+
+    function renderAll() {
+      renderFilters();
+      var all = getAllJobs();
+      document.getElementById("jobCountBadge").textContent = "총 " + all.length + "건";
+
+      var filtered = all.filter(matchesFilters);
+      if (state.sort === "dday") {
+        filtered.sort(function (a, b) { return ddayScore(a.dday) - ddayScore(b.dday); });
+      } else {
+        filtered.sort(function (a, b) { return String(b.date || "").localeCompare(String(a.date || "")); });
+      }
+
+      document.getElementById("filteredCount").textContent = String(filtered.length);
+      document.getElementById("jobList").innerHTML = filtered.length
+        ? filtered.map(jobCardHtml).join("")
+        : '<div class="empty">조건에 맞는 공고가 없습니다.<br/>필터를 초기화하거나 검색어를 바꿔보세요.</div>';
+
+      var savedJobs = all.filter(function (j) {
+        var st = userData.statuses[j.id];
+        var hasMemo = Boolean(String(userData.memos[j.id] || "").trim());
+        var isTracked = (st && st !== "미지정") || hasMemo || j.isCustom;
+        if (!isTracked) return false;
+        if (state.savedStatus !== "전체" && st !== state.savedStatus) return false;
+        return true;
+      });
+      document.getElementById("savedList").innerHTML = savedJobs.length
+        ? savedJobs.map(jobCardHtml).join("")
+        : '<div class="empty">아직 저장된 지원 공고가 없습니다.<br/>공고를 눌러 <strong>관심·서류지원</strong> 상태를 체크해 보세요.</div>';
+    }
+
+    function openDetail(id) {
+      var all = getAllJobs();
+      var job = null;
+      for (var i = 0; i < all.length; i++) {
+        if (all[i].id === id) { job = all[i]; break; }
+      }
+      if (!job) return;
+      selectedJobId = id;
+      document.getElementById("mBadges").innerHTML =
+        '<span class="src-badge src-' + escapeHtml(job.source) + '">' + escapeHtml(job.source) + '</span> <span class="dday">' + escapeHtml(job.dday || "상시") + "</span>";
+      document.getElementById("mHospital").textContent = job.hospital;
+      document.getElementById("mTitle").textContent = job.title;
+      document.getElementById("mInfo").innerHTML =
+        "<div><strong>지역:</strong> " + escapeHtml(job.region) + "</div>" +
+        "<div><strong>분야:</strong> " + escapeHtml(job.field) + (job.scale ? " (" + escapeHtml(job.scale) + ")" : "") + "</div>" +
+        "<div><strong>급여/조건:</strong> " + escapeHtml(job.salary) + "</div>" +
+        "<div><strong>등록일:</strong> " + escapeHtml(job.date || "확인 필요") + "</div>";
+      var curSt = userData.statuses[id] || "미지정";
+      document.getElementById("mStatusGroup").innerHTML = STATUSES.map(function (st) {
+        return '<button type="button" class="status-btn ' + (curSt === st ? "selected" : "") + '" data-set-status="' + st + '">' + st + "</button>";
+      }).join("");
+      document.getElementById("mMemo").value = userData.memos[id] || "";
+      var linkEl = document.getElementById("mLink");
+      linkEl.href = job.url && job.url !== "#" ? job.url : "https://www.medijob.cc/";
+      document.getElementById("mDeleteBtn").classList.toggle("hidden", !job.isCustom);
+      document.getElementById("detailModal").classList.add("open");
+    }
+
+    function fetchRemoteJobs() {
+      var syncEl = document.getElementById("syncStatus");
+      syncEl.innerHTML = '<span class="sync-dot fallback"></span>최신 공고 불러오는 중...';
+      fetch("./jobs.json?t=" + Date.now(), { cache: "no-store" })
+        .then(function (res) {
+          if (!res.ok) throw new Error("jobs.json 없음");
+          return res.json();
+        })
+        .then(function (data) {
+          var list = Array.isArray(data) ? data : (data.jobs || data.items || []);
+          var updated = data.updated_at || data.updatedAt || data.lastUpdated || "";
+          if (list.length > 0) {
+            remoteJobs = list.map(function (it, i) { return normalizeJob(it, i); });
+            syncEl.innerHTML = '<span class="sync-dot"></span>자동 동기화 완료' + (updated ? " (" + escapeHtml(updated) + ")" : "");
+          } else {
+            remoteJobs = [];
+            syncEl.innerHTML = '<span class="sync-dot fallback"></span>기본 공고 표시 중 (Actions 실행 필요)';
+          }
+          renderAll();
+        })
+        .catch(function () {
+          remoteJobs = [];
+          syncEl.innerHTML = '<span class="sync-dot fallback"></span>기본 공고 표시 중 (자동수집 대기)';
+          renderAll();
+        });
+    }
+
+    document.addEventListener("click", function (e) {
+      var rBtn = e.target.closest("[data-region]");
+      if (rBtn) { state.region = rBtn.dataset.region; renderAll(); return; }
+      var fBtn = e.target.closest("[data-field]");
+      if (fBtn) { state.field = fBtn.dataset.field; renderAll(); return; }
+      var cBtn = e.target.closest("[data-cond]");
+      if (cBtn) {
+        var c = cBtn.dataset.cond;
+        var idx = state.conds.indexOf(c);
+        if (idx !== -1) state.conds.splice(idx, 1);
+        else state.conds.push(c);
+        renderAll();
+        return;
+      }
+      var sBtn = e.target.closest("[data-source]");
+      if (sBtn) { state.source = sBtn.dataset.source; renderAll(); return; }
+      var svBtn = e.target.closest("[data-saved-status]");
+      if (svBtn) { state.savedStatus = svBtn.dataset.savedStatus; renderAll(); return; }
+
+      var card = e.target.closest(".job-card");
+      if (card) { openDetail(card.dataset.id); return; }
+
+      var stBtn = e.target.closest("[data-set-status]");
+      if (stBtn && selectedJobId) {
+        var val = stBtn.dataset.setStatus;
+        if (val === "미지정") delete userData.statuses[selectedJobId];
+        else userData.statuses[selectedJobId] = val;
+        saveUserData();
+        openDetail(selectedJobId);
+        renderAll();
+        return;
+      }
+
+      var navBtn = e.target.closest(".nav-btn");
+      if (navBtn) {
+        currentTab = navBtn.dataset.tab;
+        var navs = document.querySelectorAll(".nav-btn");
+        for (var i = 0; i < navs.length; i++) {
+          navs[i].classList.toggle("active", navs[i] === navBtn);
+        }
+        document.getElementById("tab-all").classList.toggle("hidden", currentTab !== "all");
+        document.getElementById("tab-saved").classList.toggle("hidden", currentTab !== "saved");
+        document.getElementById("tab-sites").classList.toggle("hidden", currentTab !== "sites");
+        document.getElementById("searchWrap").classList.toggle("hidden", currentTab !== "all");
+        renderAll();
+      }
+    });
+
+    document.getElementById("searchInput").addEventListener("input", function (e) {
+      state.q = e.target.value.trim();
+      renderAll();
+    });
+    document.getElementById("sortSelect").addEventListener("change", function (e) {
+      state.sort = e.target.value;
+      renderAll();
+    });
+    document.getElementById("mMemo").addEventListener("input", function (e) {
+      if (!selectedJobId) return;
+      userData.memos[selectedJobId] = e.target.value;
+      saveUserData();
+      renderAll();
+    });
+    document.getElementById("mDeleteBtn").addEventListener("click", function () {
+      if (!selectedJobId) return;
+      userData.customJobs = userData.customJobs.filter(function (j) { return j.id !== selectedJobId; });
+      delete userData.statuses[selectedJobId];
+      delete userData.memos[selectedJobId];
+      saveUserData();
+      document.getElementById("detailModal").classList.remove("open");
+      renderAll();
+    });
+
+    document.getElementById("closeDetailBtn").addEventListener("click", function () {
+      document.getElementById("detailModal").classList.remove("open");
+    });
+    document.getElementById("detailModal").addEventListener("click", function (e) {
+      if (e.target.id === "detailModal") e.target.classList.remove("open");
+    });
+
+    document.getElementById("openAddBtn").addEventListener("click", function () {
+      document.getElementById("addModal").classList.add("open");
+    });
+    document.getElementById("closeAddBtn").addEventListener("click", function () {
+      document.getElementById("addModal").classList.remove("open");
+    });
+    document.getElementById("addModal").addEventListener("click", function (e) {
+      if (e.target.id === "addModal") e.target.classList.remove("open");
+    });
+
+    document.getElementById("addForm").addEventListener("submit", function (e) {
+      e.preventDefault();
+      var fd = new FormData(e.target);
+      var tags = String(fd.get("tags") || "").split(",").map(function (s) { return s.trim(); }).filter(Boolean);
+      var newJob = {
+        id: "custom-" + Date.now(),
+        hospital: String(fd.get("hospital") || "").trim(),
+        title: String(fd.get("title") || "").trim(),
+        region: String(fd.get("region") || "").trim(),
+        field: fd.get("field"),
+        source: fd.get("source"),
+        salary: String(fd.get("salary") || "").trim() || "면접 후 결정",
+        tags: tags,
+        dday: "직접등록",
+        date: new Date().toISOString().slice(0, 10),
+        url: String(fd.get("url") || "").trim() || "#",
+        isCustom: true
+      };
+      userData.customJobs.unshift(newJob);
+      userData.statuses[newJob.id] = "관심";
+      saveUserData();
+      e.target.reset();
+      document.getElementById("addModal").classList.remove("open");
+      renderAll();
+    });
+
+    document.getElementById("exportBtn").addEventListener("click", function () {
+      var blob = new Blob([JSON.stringify(userData, null, 2)], { type: "application/json" });
+      var a = document.createElement("a");
+      a.href = URL.createObjectURL(blob);
+      a.download = "pt_moa_backup_" + new Date().toISOString().slice(0, 10) + ".json";
+      a.click();
+    });
+    document.getElementById("importBtn").addEventListener("click", function () {
+      document.getElementById("importFile").click();
+    });
+    document.getElementById("importFile").addEventListener("change", function (e) {
+      var file = e.target.files[0];
+      if (!file) return;
+      var reader = new FileReader();
+      reader.onload = function () {
+        try {
+          var parsed = JSON.parse(reader.result);
+          userData = {
+            statuses: parsed.statuses || {},
+            memos: parsed.memos || {},
+            customJobs: Array.isArray(parsed.customJobs) ? parsed.customJobs : []
+          };
+          saveUserData();
+          renderAll();
+          alert("백업 데이터를 불러왔습니다.");
+        } catch (err) {
+          alert("올바른 백업 파일이 아닙니다.");
+        }
+      };
+      reader.readAsText(file);
+    });
+
+    document.getElementById("refreshBtn").addEventListener("click", fetchRemoteJobs);
+
+    renderAll();
+    fetchRemoteJobs();
+  </script>
+</body>
+</html>
