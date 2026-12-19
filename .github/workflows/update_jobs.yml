@@ -1,0 +1,38 @@
+name: 매일 물리치료사 공고 자동 갱신
+
+on:
+  schedule:
+    - cron: '0 0,9 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: 저장소 코드 가져오기
+        uses: actions/checkout@v4
+
+      - name: Python 환경 준비
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: 필수 패키지 설치
+        run: pip install requests beautifulsoup4
+
+      - name: 공고 수집 스크립트 실행
+        env:
+          NAVER_CLIENT_ID: ${{ secrets.NAVER_CLIENT_ID }}
+          NAVER_CLIENT_SECRET: ${{ secrets.NAVER_CLIENT_SECRET }}
+        run: python fetch_jobs.py
+
+      - name: 변경된 공고 자동 저장
+        run: |
+          git config --local user.email "action@github.com"
+          git config --local user.name "GitHub Action"
+          git add jobs.json
+          git diff --staged --quiet || git commit -m "chore: 물리치료사 공고 자동 갱신"
+          git push
