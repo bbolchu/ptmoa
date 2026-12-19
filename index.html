@@ -170,6 +170,9 @@
       background: #111827;
       border-color: #111827;
     }
+    .chip.muted {
+      opacity: 0.45;
+    }
     .list-meta {
       display: flex;
       justify-content: space-between;
@@ -224,6 +227,8 @@
       color: #374151;
     }
     .src-사람인 { background: #dbeafe; color: #1d4ed8; }
+    .src-잡코리아 { background: #e0f2fe; color: #0369a1; }
+    .src-인크루트 { background: #fce7f3; color: #be185d; }
     .src-메디잡 { background: #dcfce7; color: #15803d; }
     .src-고용24 { background: #e0e7ff; color: #3730a3; }
     .src-알바천국 { background: #fef3c7; color: #b45309; }
@@ -491,6 +496,7 @@
       <div class="list-meta">
         <span>검색 결과 <strong id="filteredCount">0</strong>건</span>
         <select class="sort-select" id="sortSelect">
+          <option value="mixed">사이트별 골고루</option>
           <option value="latest">최신순</option>
           <option value="dday">마감임박순</option>
         </select>
@@ -528,6 +534,10 @@
           <strong>잡코리아</strong>
           <span>신입·경력 물리치료사 채용 검색</span>
         </a>
+        <a class="site-card" href="https://search.incruit.com/list/search.asp?col=job&kw=%EB%AC%BC%EB%A6%AC%EC%B9%98%EB%A3%8C%EC%82%AC" target="_blank" rel="noopener">
+          <strong>인크루트</strong>
+          <span>병원·센터 물리치료사 정규직 공고</span>
+        </a>
         <a class="site-card" href="https://www.work24.go.kr/" target="_blank" rel="noopener">
           <strong>고용24 (워크넷)</strong>
           <span>공공·복지관·보건소·병원 공고</span>
@@ -539,10 +549,6 @@
         <a class="site-card" href="https://m.search.naver.com/search.naver?where=m_article&query=%EB%AC%BC%EB%A6%AC%EC%B9%98%EB%A3%8C%EC%82%AC+%EC%B1%84%EC%9A%A9" target="_blank" rel="noopener">
           <strong>네이버 카페 검색</strong>
           <span>공개 카페 최신 구인글 모아보기</span>
-        </a>
-        <a class="site-card" href="https://www.albamon.com/total-search?keyword=%EB%AC%BC%EB%A6%AC%EC%B9%98%EB%A3%8C%EC%82%AC" target="_blank" rel="noopener">
-          <strong>알바몬</strong>
-          <span>물리치료사·도수·보조 단기 공고</span>
         </a>
       </div>
     </section>
@@ -579,7 +585,7 @@
   <div class="modal-backdrop" id="addModal">
     <div class="modal">
       <div class="modal-header">
-        <h3 style="margin:0; font-size:17px;">공고 직접 추가 (네이버 카페 등)</h3>
+        <h3 style="margin:0; font-size:17px;">공고 직접 추가 (네이버 카페·메디잡 등)</h3>
         <button class="close-btn" id="closeAddBtn" type="button">×</button>
       </div>
       <form id="addForm">
@@ -604,6 +610,7 @@
           <option value="메디잡">메디잡</option>
           <option value="물치협">물치협</option>
           <option value="사람인">사람인</option>
+          <option value="잡코리아">잡코리아</option>
           <option value="직접추가">직접추가</option>
         </select>
         <label class="field-label">급여 / 핵심 조건</label>
@@ -626,18 +633,13 @@
     };
 
     var FALLBACK_JOBS = [
-      { id: "init-1", source: "사람인", hospital: "서울재활병원", title: "신경계 물리치료사(성인/소아) 정규직 채용", region: "서울 은평구", field: "신경계", scale: "재활병원", salary: "회사내규 (교육비지원)", career: "신입·경력", workType: "주5일", tags: ["신입가능", "신경계", "주5일", "교육비지원"], dday: "상시채용", date: "2026-12-20", url: "https://www.saramin.co.kr/zf_user/search?searchword=%EC%84%9C%EC%9A%B8%EC%9E%AC%ED%99%9C%EB%B3%91%EC%9B%90+%EB%AC%BC%EB%A6%AC%EC%B9%98%EB%A3%8C%EC%82%AC" },
-      { id: "init-2", source: "사람인", hospital: "러스크서울병원", title: "신경계 재활 물리치료사 신입 및 경력직 모집", region: "서울 중랑구", field: "신경계", scale: "재활병원", salary: "면접 후 결정", career: "신입·경력", workType: "주5일", tags: ["신입가능", "신경계", "주5일", "교육비지원"], dday: "상시채용", date: "2026-12-20", url: "https://www.saramin.co.kr/zf_user/search?searchword=%EB%9F%AC%EC%8A%A4%ED%81%AC%EC%84%9C%EC%9A%B8%EB%B3%91%EC%9B%90+%EB%AC%BC%EB%A6%AC%EC%B9%98%EB%A3%8C%EC%82%AC" },
-      { id: "init-3", source: "메디잡", hospital: "강동삼성재활의학과병원", title: "운동치료실 신경계 물리치료사 채용 (써티 우대·신입가능)", region: "서울 강동구", field: "신경계", scale: "재활병원", salary: "연봉 협의 (보수교육 지원)", career: "신입·경력", workType: "주5일", tags: ["신입가능", "신경계", "주5일", "교육비지원"], dday: "채용시", date: "2026-12-19", url: "https://www.medijob.cc/" },
-      { id: "init-4", source: "사람인", hospital: "예담재활의학과의원", title: "정형·도수·물리치료사 정규직 모집 (인센티브 별도)", region: "경기 수원시", field: "도수", scale: "의원", salary: "연봉 3,600만~ + 인센티브", career: "경력무관", workType: "주5일", tags: ["신입가능", "도수", "인센티브"], dday: "채용시", date: "2026-12-19", url: "https://www.saramin.co.kr/zf_user/search?searchword=%EC%88%98%EC%9B%90+%EB%AC%BC%EB%A6%AC%EC%B9%98%EB%A3%8C%EC%82%AC" },
-      { id: "init-5", source: "고용24", hospital: "봄날애재활주간보호센터", title: "주간보호센터 물리치료사(기능회복훈련) 채용", region: "경기 수원시", field: "요양/센터", scale: "요양/센터", salary: "월 280~310만원", career: "신입·경력", workType: "주5일", tags: ["신입가능", "주5일", "요양/센터"], dday: "D-10", date: "2026-12-18", url: "https://www.work24.go.kr/" },
-      { id: "init-6", source: "알바천국", hospital: "서울종합데이케어센터", title: "어르신 재활 물리치료사 (주5일 / 칼퇴)", region: "서울 노원구", field: "요양/센터", scale: "요양/센터", salary: "협의", career: "신입·경력", workType: "주5일", tags: ["신입가능", "주5일"], dday: "상시채용", date: "2026-12-18", url: "https://www.alba.co.kr/search/Search?wsSrchWord=%EB%AC%BC%EB%A6%AC%EC%B9%98%EB%A3%8C%EC%82%AC" }
+      { id: "init-1", source: "사람인", hospital: "서울재활병원", title: "신경계 물리치료사(성인/소아) 정규직 채용", region: "서울 은평구", field: "신경계", scale: "재활병원", salary: "회사내규 (교육비지원)", career: "신입·경력", workType: "주5일", tags: ["신입가능", "신경계", "주5일", "교육비지원"], dday: "상시채용", date: "2026-12-20", url: "https://www.saramin.co.kr/zf_user/search?searchword=%EC%84%9C%EC%9A%B8%EC%9E%AC%ED%99%9C%EB%B3%91%EC%9B%90+%EB%AC%BC%EB%A6%AC%EC%B9%98%EB%A3%8C%EC%82%AC" }
     ];
 
     var REGIONS = ["전체", "서울", "경기", "수원", "인천", "지방/기타"];
     var FIELDS = ["전체", "신경계", "근골격계", "도수", "소아", "스포츠", "요양/센터"];
     var CONDS = ["신입가능", "주5일", "교육비지원", "기숙사", "인센티브"];
-    var SOURCES = ["전체", "사람인", "메디잡", "고용24", "물치협", "알바천국", "네이버카페", "직접추가"];
+    var SOURCES = ["전체", "사람인", "잡코리아", "인크루트", "알바천국", "메디잡", "고용24", "네이버카페", "직접추가"];
     var STATUSES = ["미지정", "관심", "서류지원", "면접예정", "합격", "불합격"];
 
     var STORAGE_KEY = "pt_moa_user_data_v1";
@@ -652,7 +654,7 @@
       field: "전체",
       conds: [],
       source: "전체",
-      sort: "latest",
+      sort: "mixed",
       savedStatus: "전체"
     };
 
@@ -741,6 +743,32 @@
       return 999;
     }
 
+    function interleaveBySource(jobs) {
+      var buckets = {};
+      var order = [];
+      for (var i = 0; i < jobs.length; i++) {
+        var src = jobs[i].source || "기타";
+        if (!buckets[src]) {
+          buckets[src] = [];
+          order.push(src);
+        }
+        buckets[src].push(jobs[i]);
+      }
+      var result = [];
+      var added = true;
+      while (added) {
+        added = false;
+        for (var k = 0; k < order.length; k++) {
+          var list = buckets[order[k]];
+          if (list.length > 0) {
+            result.push(list.shift());
+            added = true;
+          }
+        }
+      }
+      return result;
+    }
+
     function matchesFilters(job) {
       if (state.q) {
         var hay = (job.hospital + " " + job.title + " " + job.region + " " + job.field + " " + job.salary + " " + job.source + " " + (job.tags || []).join(" ")).toLowerCase();
@@ -763,7 +791,13 @@
       return true;
     }
 
-    function renderFilters() {
+    function renderFilters(allJobs) {
+      var sourceCounts = {};
+      for (var i = 0; i < allJobs.length; i++) {
+        var s = allJobs[i].source || "기타";
+        sourceCounts[s] = (sourceCounts[s] || 0) + 1;
+      }
+
       document.getElementById("regionFilters").innerHTML = REGIONS.map(function (r) {
         return '<button type="button" class="chip ' + (state.region === r ? "active" : "") + '" data-region="' + r + '">' + r + "</button>";
       }).join("");
@@ -778,7 +812,10 @@
       }).join("");
 
       document.getElementById("sourceFilters").innerHTML = SOURCES.map(function (s) {
-        return '<button type="button" class="chip ' + (state.source === s ? "active" : "") + '" data-source="' + s + '">' + s + "</button>";
+        var cnt = s === "전체" ? allJobs.length : (sourceCounts[s] || 0);
+        var label = s === "전체" ? ("전체 " + cnt) : (cnt > 0 ? (s + " " + cnt) : s);
+        var muted = (s !== "전체" && cnt === 0) ? " muted" : "";
+        return '<button type="button" class="chip ' + (state.source === s ? "active" : "") + muted + '" data-source="' + s + '">' + label + "</button>";
       }).join("");
 
       var savedOpts = ["전체", "관심", "서류지원", "면접예정", "합격", "불합격"];
@@ -819,13 +856,16 @@
     }
 
     function renderAll() {
-      renderFilters();
       var all = getAllJobs();
+      renderFilters(all);
       document.getElementById("jobCountBadge").textContent = "총 " + all.length + "건";
 
       var filtered = all.filter(matchesFilters);
       if (state.sort === "dday") {
         filtered.sort(function (a, b) { return ddayScore(a.dday) - ddayScore(b.dday); });
+      } else if (state.sort === "mixed") {
+        filtered.sort(function (a, b) { return String(b.date || "").localeCompare(String(a.date || "")); });
+        filtered = interleaveBySource(filtered);
       } else {
         filtered.sort(function (a, b) { return String(b.date || "").localeCompare(String(a.date || "")); });
       }
