@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-28 18:50",
+  "updated_at": "2026-12-29 10:05",
   "count": 200,
   "summary": {
     "사람인": {
-      "count": 80,
-      "status": "HTTP 200"
+      "count": 0,
+      "status": "ERROR: HTTPSConnectionPool(host='www.saramin.co.kr', port=443): Max retries exceeded with url: /zf_user/search/recruit?searchType=search&searchword=%EB%AC%BC%EB%A6%AC%EC%B9%98%EB%A3%8C%EC%82%AC&recruitPage=2&recruitSort=reg_dt (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.saramin.co.kr', port=443) at 0x7f4e96ee6e90>, 'Connection to www.saramin.co.kr timed out. (connect timeout=15)'))"
     },
     "잡코리아": {
       "count": 20,
@@ -32,6 +32,1057 @@
     }
   },
   "jobs": [
+    {
+      "id": "jobkorea-631cd55c4a",
+      "source": "잡코리아",
+      "hospital": "잡코리아 채용기관",
+      "title": "[서초시니어타운] 물리치료사 채용",
+      "region": "서울",
+      "field": "요양/센터",
+      "salary": "면접 후 결정",
+      "career": "신입·경력",
+      "workType": "",
+      "tags": [],
+      "dday": "채용시",
+      "date": "2026-12-29",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50290361?Oem_Code=C1&logpath=1&stext=%EB%AC%BC%EB%A6%AC%EC%B9%98%EB%A3%8C%EC%82%AC&listno=1&sc=630&traceId=e2578411d845e5deea6fd4eeabd868ef"
+    },
+    {
+      "id": "jobkorea-cdb29dd399",
+      "source": "잡코리아",
+      "hospital": "잡코리아 채용기관",
+      "title": "사내의원 물리치료사 채용",
+      "region": "서울",
+      "field": "근골격계",
+      "salary": "면접 후 결정",
+      "career": "신입·경력",
+      "workType": "",
+      "tags": [],
+      "dday": "채용시",
+      "date": "2026-12-29",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50453528?Oem_Code=C1&logpath=1&stext=%EB%AC%BC%EB%A6%AC%EC%B9%98%EB%A3%8C%EC%82%AC&listno=2&sc=630&traceId=e2578411d845e5deea6fd4eeabd868ef"
+    },
+    {
+      "id": "jobkorea-56256ee121",
+      "source": "잡코리아",
+      "hospital": "잡코리아 채용기관",
+      "title": "재활치료팀 물리치료사 모집",
+      "region": "전북",
+      "field": "근골격계",
+      "salary": "면접 후 결정",
+      "career": "신입·경력",
+      "workType": "",
+      "tags": [
+        "신입가능"
+      ],
+      "dday": "채용시",
+      "date": "2026-12-29",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50473292?Oem_Code=C1&logpath=1&stext=%EB%AC%BC%EB%A6%AC%EC%B9%98%EB%A3%8C%EC%82%AC&listno=3&sc=630&traceId=e2578411d845e5deea6fd4eeabd868ef"
+    },
+    {
+      "id": "jobkorea-3cf9247fb2",
+      "source": "잡코리아",
+      "hospital": "잡코리아 채용기관",
+      "title": "[행복한요양원 청운점] 물리치료사 채용",
+      "region": "경기",
+      "field": "요양/센터",
+      "salary": "면접 후 결정",
+      "career": "신입·경력",
+      "workType": "",
+      "tags": [],
+      "dday": "채용시",
+      "date": "2026-12-29",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50316948?Oem_Code=C1&logpath=1&stext=%EB%AC%BC%EB%A6%AC%EC%B9%98%EB%A3%8C%EC%82%AC&listno=4&sc=630&traceId=e2578411d845e5deea6fd4eeabd868ef"
+    },
+    {
+      "id": "jobkorea-059aaca988",
+      "source": "잡코리아",
+      "hospital": "잡코리아 채용기관",
+      "title": "물리치료사 구인",
+      "region": "제주",
+      "field": "근골격계",
+      "salary": "면접 후 결정",
+      "career": "신입·경력",
+      "workType": "",
+      "tags": [
+        "신입가능"
+      ],
+      "dday": "채용시",
+      "date": "2026-12-29",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50469412?Oem_Code=C1&logpath=1&stext=%EB%AC%BC%EB%A6%AC%EC%B9%98%EB%A3%8C%EC%82%AC&listno=5&sc=630&traceId=e2578411d845e5deea6fd4eeabd868ef"
+    },
+    {
+      "id": "jobkorea-49e824bb3a",
+      "source": "잡코리아",
+      "hospital": "잡코리아 채용기관",
+      "title": "[행복한요양원 분당3관] 물리치료사 채용",
+      "region": "경기",
+      "field": "요양/센터",
+      "salary": "면접 후 결정",
+      "career": "신입·경력",
+      "workType": "",
+      "tags": [],
+      "dday": "채용시",
+      "date": "2026-12-29",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50571356?Oem_Code=C1&logpath=1&stext=%EB%AC%BC%EB%A6%AC%EC%B9%98%EB%A3%8C%EC%82%AC&listno=6&sc=630&traceId=e2578411d845e5deea6fd4eeabd868ef"
+    },
+    {
+      "id": "jobkorea-bb5adf77b8",
+      "source": "잡코리아",
+      "hospital": "잡코리아 채용기관",
+      "title": "경인권역재활병원 비정규직(대체인력) 물리치료사(1) 채용",
+      "region": "인천",
+      "field": "신경계",
+      "salary": "면접 후 결정",
+      "career": "신입·경력",
+      "workType": "",
+      "tags": [
+        "신입가능"
+      ],
+      "dday": "채용시",
+      "date": "2026-12-29",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50603641?Oem_Code=C1&logpath=1&stext=%EB%AC%BC%EB%A6%AC%EC%B9%98%EB%A3%8C%EC%82%AC&listno=7&sc=630&traceId=e2578411d845e5deea6fd4eeabd868ef"
+    },
+    {
+      "id": "jobkorea-32087128de",
+      "source": "잡코리아",
+      "hospital": "잡코리아 채용기관",
+      "title": "경인권역재활병원 비정규직(대체인력) 물리치료사(2) 채용",
+      "region": "인천",
+      "field": "신경계",
+      "salary": "면접 후 결정",
+      "career": "신입·경력",
+      "workType": "",
+      "tags": [
+        "신입가능"
+      ],
+      "dday": "채용시",
+      "date": "2026-12-29",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50603449?Oem_Code=C1&logpath=1&stext=%EB%AC%BC%EB%A6%AC%EC%B9%98%EB%A3%8C%EC%82%AC&listno=8&sc=630&traceId=e2578411d845e5deea6fd4eeabd868ef"
+    },
+    {
+      "id": "jobkorea-308eed741c",
+      "source": "잡코리아",
+      "hospital": "잡코리아 채용기관",
+      "title": "경인권역재활병원 비정규직(대체인력) 물리치료사(3) 채용",
+      "region": "인천",
+      "field": "신경계",
+      "salary": "면접 후 결정",
+      "career": "신입·경력",
+      "workType": "",
+      "tags": [
+        "신입가능"
+      ],
+      "dday": "채용시",
+      "date": "2026-12-29",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50603370?Oem_Code=C1&logpath=1&stext=%EB%AC%BC%EB%A6%AC%EC%B9%98%EB%A3%8C%EC%82%AC&listno=9&sc=630&traceId=e2578411d845e5deea6fd4eeabd868ef"
+    },
+    {
+      "id": "jobkorea-1492a5469b",
+      "source": "잡코리아",
+      "hospital": "잡코리아 채용기관",
+      "title": "공주시 주은라파스요양병원 물리치료사 채용공고",
+      "region": "충남",
+      "field": "요양/센터",
+      "salary": "면접 후 결정",
+      "career": "신입·경력",
+      "workType": "",
+      "tags": [
+        "신입가능"
+      ],
+      "dday": "채용시",
+      "date": "2026-12-29",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50502339?Oem_Code=C1&logpath=1&stext=%EB%AC%BC%EB%A6%AC%EC%B9%98%EB%A3%8C%EC%82%AC&listno=10&sc=630&traceId=e2578411d845e5deea6fd4eeabd868ef"
+    },
+    {
+      "id": "jobkorea-89c4c2eb71",
+      "source": "잡코리아",
+      "hospital": "잡코리아 채용기관",
+      "title": "물리치료사 선생님을 초빙합니다.",
+      "region": "충남",
+      "field": "근골격계",
+      "salary": "면접 후 결정",
+      "career": "신입·경력",
+      "workType": "",
+      "tags": [
+        "신입가능"
+      ],
+      "dday": "채용시",
+      "date": "2026-12-29",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50515483?Oem_Code=C1&logpath=1&stext=%EB%AC%BC%EB%A6%AC%EC%B9%98%EB%A3%8C%EC%82%AC&listno=11&sc=630&traceId=e2578411d845e5deea6fd4eeabd868ef"
+    },
+    {
+      "id": "jobkorea-e9aa0fdd0f",
+      "source": "잡코리아",
+      "hospital": "잡코리아 채용기관",
+      "title": "두바이 코리햅 클리닉 물리치료사 모집",
+      "region": "상세 확인",
+      "field": "근골격계",
+      "salary": "면접 후 결정",
+      "career": "신입·경력",
+      "workType": "",
+      "tags": [],
+      "dday": "채용시",
+      "date": "2026-12-29",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50350162?Oem_Code=C1&logpath=1&stext=%EB%AC%BC%EB%A6%AC%EC%B9%98%EB%A3%8C%EC%82%AC&listno=12&sc=630&traceId=e2578411d845e5deea6fd4eeabd868ef"
+    },
+    {
+      "id": "jobkorea-5e1ba8d603",
+      "source": "잡코리아",
+      "hospital": "잡코리아 채용기관",
+      "title": "서울재활병원 소아물리치료사 모집",
+      "region": "서울재활병원",
+      "field": "신경계",
+      "salary": "면접 후 결정",
+      "career": "신입·경력",
+      "workType": "",
+      "tags": [],
+      "dday": "채용시",
+      "date": "2026-12-29",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50584998?Oem_Code=C1&logpath=1&stext=%EB%AC%BC%EB%A6%AC%EC%B9%98%EB%A3%8C%EC%82%AC&listno=13&sc=630&traceId=e2578411d845e5deea6fd4eeabd868ef"
+    },
+    {
+      "id": "jobkorea-2e38f4ee43",
+      "source": "잡코리아",
+      "hospital": "잡코리아 채용기관",
+      "title": "[(의)거명의료재단] 물리치료사 계약직 채용 (대체인력)",
+      "region": "전남광주",
+      "field": "근골격계",
+      "salary": "면접 후 결정",
+      "career": "신입·경력",
+      "workType": "",
+      "tags": [
+        "신입가능"
+      ],
+      "dday": "채용시",
+      "date": "2026-12-29",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50541496?Oem_Code=C1&logpath=1&stext=%EB%AC%BC%EB%A6%AC%EC%B9%98%EB%A3%8C%EC%82%AC&listno=14&sc=630&traceId=e2578411d845e5deea6fd4eeabd868ef"
+    },
+    {
+      "id": "jobkorea-b18c759c0f",
+      "source": "잡코리아",
+      "hospital": "잡코리아 채용기관",
+      "title": "재활치료팀(물리치료사) 채용",
+      "region": "울산",
+      "field": "요양/센터",
+      "salary": "면접 후 결정",
+      "career": "신입·경력",
+      "workType": "",
+      "tags": [
+        "신입가능"
+      ],
+      "dday": "채용시",
+      "date": "2026-12-29",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50537552?Oem_Code=C1&logpath=1&stext=%EB%AC%BC%EB%A6%AC%EC%B9%98%EB%A3%8C%EC%82%AC&listno=15&sc=630&traceId=e2578411d845e5deea6fd4eeabd868ef"
+    },
+    {
+      "id": "jobkorea-36989e1c9b",
+      "source": "잡코리아",
+      "hospital": "잡코리아 채용기관",
+      "title": "부천 새울병원 재활치료센터 물리치료사 채용",
+      "region": "부천",
+      "field": "근골격계",
+      "salary": "면접 후 결정",
+      "career": "신입·경력",
+      "workType": "",
+      "tags": [],
+      "dday": "채용시",
+      "date": "2026-12-29",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50484706?Oem_Code=C1&logpath=1&stext=%EB%AC%BC%EB%A6%AC%EC%B9%98%EB%A3%8C%EC%82%AC&listno=16&sc=630&traceId=e2578411d845e5deea6fd4eeabd868ef"
+    },
+    {
+      "id": "jobkorea-a1e5c1cb45",
+      "source": "잡코리아",
+      "hospital": "잡코리아 채용기관",
+      "title": "[새강병원] 스포츠 퍼포먼스 센터 물리치료사/트레이너 채용",
+      "region": "전북",
+      "field": "스포츠",
+      "salary": "면접 후 결정",
+      "career": "신입·경력",
+      "workType": "",
+      "tags": [
+        "신입가능"
+      ],
+      "dday": "채용시",
+      "date": "2026-12-29",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50587173?Oem_Code=C1&logpath=1&stext=%EB%AC%BC%EB%A6%AC%EC%B9%98%EB%A3%8C%EC%82%AC&listno=17&sc=630&traceId=e2578411d845e5deea6fd4eeabd868ef"
+    },
+    {
+      "id": "jobkorea-6661440042",
+      "source": "잡코리아",
+      "hospital": "잡코리아 채용기관",
+      "title": "[이레행복요양원] 작업치료사 / 물리치료사 (육아휴직 대체) 채용",
+      "region": "인천",
+      "field": "요양/센터",
+      "salary": "면접 후 결정",
+      "career": "신입·경력",
+      "workType": "",
+      "tags": [
+        "신입가능"
+      ],
+      "dday": "채용시",
+      "date": "2026-12-29",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50523977?Oem_Code=C1&logpath=1&stext=%EB%AC%BC%EB%A6%AC%EC%B9%98%EB%A3%8C%EC%82%AC&listno=18&sc=630&traceId=e2578411d845e5deea6fd4eeabd868ef"
+    },
+    {
+      "id": "jobkorea-b7622023cb",
+      "source": "잡코리아",
+      "hospital": "잡코리아 채용기관",
+      "title": "림프마사지 가능하신 선생님(물리치료사, 림프치료사) 채용합니다.",
+      "region": "전남광주",
+      "field": "근골격계",
+      "salary": "면접 후 결정",
+      "career": "신입·경력",
+      "workType": "",
+      "tags": [],
+      "dday": "채용시",
+      "date": "2026-12-29",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50599024?Oem_Code=C1&logpath=1&stext=%EB%AC%BC%EB%A6%AC%EC%B9%98%EB%A3%8C%EC%82%AC&listno=19&sc=630&traceId=e2578411d845e5deea6fd4eeabd868ef"
+    },
+    {
+      "id": "jobkorea-8da4ad8bfb",
+      "source": "잡코리아",
+      "hospital": "잡코리아 채용기관",
+      "title": "[문영래정형외과병원] 물리치료사 채용공고 (대체인력)",
+      "region": "전남광주",
+      "field": "근골격계",
+      "salary": "면접 후 결정",
+      "career": "신입·경력",
+      "workType": "",
+      "tags": [
+        "신입가능"
+      ],
+      "dday": "채용시",
+      "date": "2026-12-29",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50445652?Oem_Code=C1&logpath=1&stext=%EB%AC%BC%EB%A6%AC%EC%B9%98%EB%A3%8C%EC%82%AC&listno=20&sc=630&traceId=e2578411d845e5deea6fd4eeabd868ef"
+    },
+    {
+      "id": "incruit-7931661835",
+      "source": "인크루트",
+      "hospital": "(복)희망나눔재단",
+      "title": "작업치료사 또는 물리치료사 모집",
+      "region": "충남",
+      "field": "근골격계",
+      "salary": "면접 후 결정",
+      "career": "신입·경력",
+      "workType": "",
+      "tags": [
+        "신입가능"
+      ],
+      "dday": "채용시",
+      "date": "2026-12-29",
+      "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612150001890&src=etc*search"
+    },
+    {
+      "id": "incruit-3de53bc476",
+      "source": "인크루트",
+      "hospital": "새봄의원",
+      "title": "물리치료사",
+      "region": "전북",
+      "field": "근골격계",
+      "salary": "면접 후 결정",
+      "career": "신입·경력",
+      "workType": "",
+      "tags": [
+        "신입가능"
+      ],
+      "dday": "채용시",
+      "date": "2026-12-29",
+      "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612140004107&src=etc*search"
+    },
+    {
+      "id": "incruit-2daacf3131",
+      "source": "인크루트",
+      "hospital": "건강돌봄주야간보호센터",
+      "title": "노인주간보호센터 물리치료사, 작업치료사, 운동치료사 구인공고",
+      "region": "경기",
+      "field": "신경계",
+      "salary": "면접 후 결정",
+      "career": "신입·경력",
+      "workType": "",
+      "tags": [
+        "신입가능"
+      ],
+      "dday": "~12.31",
+      "date": "2026-12-29",
+      "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612150003062&src=etc*search"
+    },
+    {
+      "id": "incruit-852a6462e0",
+      "source": "인크루트",
+      "hospital": "의정부재활요양원",
+      "title": "물리치료사 모집",
+      "region": "의정부재활요양원",
+      "field": "요양/센터",
+      "salary": "면접 후 결정",
+      "career": "신입·경력",
+      "workType": "",
+      "tags": [],
+      "dday": "채용시",
+      "date": "2026-12-29",
+      "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612140001324&src=etc*search"
+    },
+    {
+      "id": "incruit-1bcdaa29e2",
+      "source": "인크루트",
+      "hospital": "씨앤디의료소비자생활협동조합",
+      "title": "물리치료사 채용공고",
+      "region": "경남",
+      "field": "근골격계",
+      "salary": "면접 후 결정",
+      "career": "신입·경력",
+      "workType": "",
+      "tags": [
+        "신입가능"
+      ],
+      "dday": "채용시",
+      "date": "2026-12-29",
+      "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612220003023&src=etc*search"
+    },
+    {
+      "id": "incruit-4455facced",
+      "source": "인크루트",
+      "hospital": "앨리스 인서울 요양원",
+      "title": "물리치료사 모집공고",
+      "region": "서울",
+      "field": "요양/센터",
+      "salary": "면접 후 결정",
+      "career": "신입·경력",
+      "workType": "",
+      "tags": [
+        "신입가능"
+      ],
+      "dday": "~12.30",
+      "date": "2026-12-29",
+      "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612150003015&src=etc*search"
+    },
+    {
+      "id": "incruit-3449b8192c",
+      "source": "인크루트",
+      "hospital": "우성재활의학과의원",
+      "title": "물리치료사구인",
+      "region": "강원",
+      "field": "근골격계",
+      "salary": "면접 후 결정",
+      "career": "신입·경력",
+      "workType": "",
+      "tags": [
+        "신입가능"
+      ],
+      "dday": "~01.20",
+      "date": "2026-12-29",
+      "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612180000498&src=etc*search"
+    },
+    {
+      "id": "incruit-3175e2a2d9",
+      "source": "인크루트",
+      "hospital": "의료법인 대화의료재단 원주효요양원",
+      "title": "물리치료사 또는 작업치료사 구인합니다.",
+      "region": "강원",
+      "field": "요양/센터",
+      "salary": "면접 후 결정",
+      "career": "신입·경력",
+      "workType": "",
+      "tags": [
+        "신입가능"
+      ],
+      "dday": "~01.06",
+      "date": "2026-12-29",
+      "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612230003030&src=etc*search"
+    },
+    {
+      "id": "incruit-5334f6dd83",
+      "source": "인크루트",
+      "hospital": "오신경외과의원",
+      "title": "물리치료사 모집",
+      "region": "전남광주",
+      "field": "근골격계",
+      "salary": "면접 후 결정",
+      "career": "신입·경력",
+      "workType": "",
+      "tags": [
+        "신입가능"
+      ],
+      "dday": "채용시",
+      "date": "2026-12-29",
+      "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612230002480&src=etc*search"
+    },
+    {
+      "id": "incruit-55c2c91c42",
+      "source": "인크루트",
+      "hospital": "한빛마을",
+      "title": "물리치료사 모집합니다.",
+      "region": "강원",
+      "field": "근골격계",
+      "salary": "면접 후 결정",
+      "career": "신입·경력",
+      "workType": "",
+      "tags": [
+        "신입가능"
+      ],
+      "dday": "~12.30",
+      "date": "2026-12-29",
+      "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612160000636&src=etc*search"
+    },
+    {
+      "id": "incruit-ee523fd007",
+      "source": "인크루트",
+      "hospital": "사회복지법인내원마하병원",
+      "title": "마하재활병원 물리치료사 채용",
+      "region": "경남",
+      "field": "신경계",
+      "salary": "면접 후 결정",
+      "career": "신입·경력",
+      "workType": "",
+      "tags": [
+        "신입가능"
+      ],
+      "dday": "채용시",
+      "date": "2026-12-29",
+      "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612210002233&src=etc*search"
+    },
+    {
+      "id": "incruit-c4b988ad02",
+      "source": "인크루트",
+      "hospital": "늘봄시니어케어센터",
+      "title": "요양시설 물리치료사 구인",
+      "region": "서울",
+      "field": "요양/센터",
+      "salary": "면접 후 결정",
+      "career": "신입·경력",
+      "workType": "",
+      "tags": [
+        "신입가능"
+      ],
+      "dday": "~12.31",
+      "date": "2026-12-29",
+      "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612160002733&src=etc*search"
+    },
+    {
+      "id": "incruit-34a4a8f8a8",
+      "source": "인크루트",
+      "hospital": "날마다청춘노인복지센터",
+      "title": "주간보호 물리치료사 채용",
+      "region": "충남",
+      "field": "요양/센터",
+      "salary": "면접 후 결정",
+      "career": "신입·경력",
+      "workType": "",
+      "tags": [
+        "신입가능"
+      ],
+      "dday": "채용시",
+      "date": "2026-12-29",
+      "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612170002939&src=etc*search"
+    },
+    {
+      "id": "incruit-0916efe09f",
+      "source": "인크루트",
+      "hospital": "엠마우스요양병원",
+      "title": "엠마우스 요양병원 물리치료사 및 작업치료사 구인합니다.",
+      "region": "경남",
+      "field": "요양/센터",
+      "salary": "면접 후 결정",
+      "career": "신입·경력",
+      "workType": "",
+      "tags": [
+        "신입가능"
+      ],
+      "dday": "~12.31",
+      "date": "2026-12-29",
+      "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612150001298&src=etc*search"
+    },
+    {
+      "id": "incruit-7ccc260316",
+      "source": "인크루트",
+      "hospital": "대명노인전문요양원",
+      "title": "대명노인전문요양원 물리치료사/작업치료사 채용",
+      "region": "충남",
+      "field": "요양/센터",
+      "salary": "면접 후 결정",
+      "career": "신입·경력",
+      "workType": "",
+      "tags": [
+        "신입가능"
+      ],
+      "dday": "채용시",
+      "date": "2026-12-29",
+      "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612280001223&src=etc*search"
+    },
+    {
+      "id": "incruit-95b0736dba",
+      "source": "인크루트",
+      "hospital": "의료법인삼산의료재단원주그린병원",
+      "title": "삼산병원 물리치료사 채용",
+      "region": "강원",
+      "field": "근골격계",
+      "salary": "면접 후 결정",
+      "career": "신입·경력",
+      "workType": "",
+      "tags": [
+        "신입가능"
+      ],
+      "dday": "채용시",
+      "date": "2026-12-29",
+      "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612220002171&src=etc*search"
+    },
+    {
+      "id": "incruit-23bc6119f5",
+      "source": "인크루트",
+      "hospital": "삼성연합의원",
+      "title": "삼성연합의원 물리치료사 채용",
+      "region": "경북",
+      "field": "근골격계",
+      "salary": "면접 후 결정",
+      "career": "신입·경력",
+      "workType": "",
+      "tags": [
+        "신입가능"
+      ],
+      "dday": "채용시",
+      "date": "2026-12-29",
+      "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612180003202&src=etc*search"
+    },
+    {
+      "id": "incruit-b420902d25",
+      "source": "인크루트",
+      "hospital": "해든 통영 프리미엄요양원",
+      "title": "물리치료사및 작업치료사 모집합니다.[통영고용센터 채용대행]",
+      "region": "경남",
+      "field": "요양/센터",
+      "salary": "면접 후 결정",
+      "career": "신입·경력",
+      "workType": "",
+      "tags": [
+        "신입가능"
+      ],
+      "dday": "채용시",
+      "date": "2026-12-29",
+      "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612180002270&src=etc*search"
+    },
+    {
+      "id": "incruit-80857e869a",
+      "source": "인크루트",
+      "hospital": "의료법인희연의료재단희연병원",
+      "title": "2027 희연재활병원 물리치료사 채용",
+      "region": "경남",
+      "field": "신경계",
+      "salary": "면접 후 결정",
+      "career": "신입·경력",
+      "workType": "",
+      "tags": [
+        "신입가능"
+      ],
+      "dday": "~01.05",
+      "date": "2026-12-29",
+      "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612220003549&src=etc*search"
+    },
+    {
+      "id": "incruit-75ff77a410",
+      "source": "인크루트",
+      "hospital": "늘봄재활요양병원",
+      "title": "2027 신규 물리치료사 모집",
+      "region": "제주",
+      "field": "요양/센터",
+      "salary": "면접 후 결정",
+      "career": "신입·경력",
+      "workType": "",
+      "tags": [
+        "신입가능"
+      ],
+      "dday": "채용시",
+      "date": "2026-12-29",
+      "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612180002401&src=etc*search"
+    },
+    {
+      "id": "incruit-10206c3855",
+      "source": "인크루트",
+      "hospital": "와부데이케어센터",
+      "title": "물리치료사를 모집합니다.",
+      "region": "경기",
+      "field": "요양/센터",
+      "salary": "면접 후 결정",
+      "career": "신입·경력",
+      "workType": "",
+      "tags": [
+        "신입가능"
+      ],
+      "dday": "채용시",
+      "date": "2026-12-29",
+      "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612210001842&src=etc*search"
+    },
+    {
+      "id": "incruit-f95dfe4c3f",
+      "source": "인크루트",
+      "hospital": "화성꽃피는요양원",
+      "title": "화성꽃피는요양원 물리치료사, 작업치료사 선생님 모집",
+      "region": "화성꽃피는요양원",
+      "field": "요양/센터",
+      "salary": "면접 후 결정",
+      "career": "신입·경력",
+      "workType": "",
+      "tags": [
+        "신입가능"
+      ],
+      "dday": "~01.18",
+      "date": "2026-12-29",
+      "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612180001024&src=etc*search"
+    },
+    {
+      "id": "incruit-deac82a888",
+      "source": "인크루트",
+      "hospital": "한가족 노인주간보호센터",
+      "title": "한가족 노인주간보호센터 물리치료사, 작업치료사 채용 공고",
+      "region": "충남",
+      "field": "요양/센터",
+      "salary": "면접 후 결정",
+      "career": "신입·경력",
+      "workType": "",
+      "tags": [
+        "신입가능"
+      ],
+      "dday": "채용시",
+      "date": "2026-12-29",
+      "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612140003384&src=etc*search"
+    },
+    {
+      "id": "incruit-f19435b984",
+      "source": "인크루트",
+      "hospital": "봄 주간보호센터",
+      "title": "봄주간보호센터 물리치료사 구인",
+      "region": "전북",
+      "field": "요양/센터",
+      "salary": "면접 후 결정",
+      "career": "신입·경력",
+      "workType": "",
+      "tags": [
+        "신입가능"
+      ],
+      "dday": "채용시",
+      "date": "2026-12-29",
+      "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612140002764&src=etc*search"
+    },
+    {
+      "id": "incruit-3e81e73572",
+      "source": "인크루트",
+      "hospital": "푸른빛요양원",
+      "title": "작업/물리치료사선생님을 모십니다.",
+      "region": "인천",
+      "field": "요양/센터",
+      "salary": "면접 후 결정",
+      "career": "신입·경력",
+      "workType": "",
+      "tags": [
+        "신입가능"
+      ],
+      "dday": "~01.06",
+      "date": "2026-12-29",
+      "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612230003271&src=etc*search"
+    },
+    {
+      "id": "alba-d8c37bd4dd",
+      "source": "알바천국",
+      "hospital": "기관명 확인",
+      "title": "백수미소요양원경기 파주시 전체 백수미소요양원재활을 선도할 물리치료사 작업치료사 추가 채용 공고 2027.02.27 마감",
+      "region": "경기",
+      "field": "요양/센터",
+      "salary": "협의",
+      "career": "신입·경력",
+      "workType": "",
+      "tags": [],
+      "dday": "상시채용",
+      "date": "2026-12-29",
+      "url": "https://www.alba.co.kr/job/Detail?adid=148949835&listmenucd=SEARCH"
+    },
+    {
+      "id": "alba-0be3c3deaa",
+      "source": "알바천국",
+      "hospital": "기관명 확인",
+      "title": "의료법인 우암의료재단전남광주 북구 전체 의료법인 우암의료재단 첨단우암병원에서 신입 물리치료사 선생님 모집합니다 2027.01.08 마감",
+      "region": "전남광주",
+      "field": "근골격계",
+      "salary": "협의",
+      "career": "신입·경력",
+      "workType": "",
+      "tags": [
+        "신입가능"
+      ],
+      "dday": "상시채용",
+      "date": "2026-12-29",
+      "url": "https://www.alba.co.kr/job/Detail?adid=148949783&listmenucd=SEARCH"
+    },
+    {
+      "id": "alba-1e90bec788",
+      "source": "알바천국",
+      "hospital": "기관명 확인",
+      "title": "선부요양원경기 안산시 단원구 전체 선부요양원에서 함께 근무하실 물리작업치료사 선생님을 모십니다 육아휴직대체 2027.01.11 마감",
+      "region": "경기",
+      "field": "요양/센터",
+      "salary": "협의",
+      "career": "신입·경력",
+      "workType": "",
+      "tags": [],
+      "dday": "상시채용",
+      "date": "2026-12-29",
+      "url": "https://www.alba.co.kr/job/Detail?adid=148949676&listmenucd=SEARCH"
+    },
+    {
+      "id": "alba-30a1f22316",
+      "source": "알바천국",
+      "hospital": "기관명 확인",
+      "title": "대명노인전문요양원충남 천안시 동남구 전체 대명노인전문요양원 물리치료사작업치료사 채용 2027.02.23 마감",
+      "region": "충남",
+      "field": "요양/센터",
+      "salary": "협의",
+      "career": "신입·경력",
+      "workType": "",
+      "tags": [],
+      "dday": "상시채용",
+      "date": "2026-12-29",
+      "url": "https://www.alba.co.kr/job/Detail?adid=148948942&listmenucd=SEARCH"
+    },
+    {
+      "id": "alba-565e52b863",
+      "source": "알바천국",
+      "hospital": "기관명 확인",
+      "title": "부부 요양병원전남광주 목포시 전체 부부요양병원에서 물리치료사를 채용 합니다 2027.02.27 마감",
+      "region": "전남광주",
+      "field": "요양/센터",
+      "salary": "협의",
+      "career": "신입·경력",
+      "workType": "",
+      "tags": [],
+      "dday": "상시채용",
+      "date": "2026-12-29",
+      "url": "https://www.alba.co.kr/job/Detail?adid=148948677&listmenucd=SEARCH"
+    },
+    {
+      "id": "alba-0839b64947",
+      "source": "알바천국",
+      "hospital": "기관명 확인",
+      "title": "차오름요양원경북 예천군 전체 차오름요양원 물리작업치료사 채용공고탄력적 근로시간제 2027.02.27 마감",
+      "region": "경북",
+      "field": "요양/센터",
+      "salary": "협의",
+      "career": "신입·경력",
+      "workType": "",
+      "tags": [],
+      "dday": "상시채용",
+      "date": "2026-12-29",
+      "url": "https://www.alba.co.kr/job/Detail?adid=148948205&listmenucd=SEARCH"
+    },
+    {
+      "id": "alba-3c7724cf9f",
+      "source": "알바천국",
+      "hospital": "기관명 확인",
+      "title": "가야숭산재가복지센터경남 합천군 전체 긴급 가야숭산재가복지센터 주간보호 간호사간호조무사물리치료사작업치료사 채용 정규직시간제 협의 가능 2027.01.11 마감",
+      "region": "경남",
+      "field": "요양/센터",
+      "salary": "협의",
+      "career": "신입·경력",
+      "workType": "",
+      "tags": [],
+      "dday": "상시채용",
+      "date": "2026-12-29",
+      "url": "https://www.alba.co.kr/job/Detail?adid=148947829&listmenucd=SEARCH"
+    },
+    {
+      "id": "alba-7a2ce231d6",
+      "source": "알바천국",
+      "hospital": "기관명 확인",
+      "title": "흥업요양원강원 원주시 전체 흥업요양원에서 어르신을 섬겨주실 물리치료사 선생님을 모십니다 2027.01.23 마감",
+      "region": "강원",
+      "field": "요양/센터",
+      "salary": "협의",
+      "career": "신입·경력",
+      "workType": "",
+      "tags": [],
+      "dday": "상시채용",
+      "date": "2026-12-29",
+      "url": "https://www.alba.co.kr/job/Detail?adid=148904333&listmenucd=SEARCH"
+    },
+    {
+      "id": "alba-55e6f7c7a3",
+      "source": "알바천국",
+      "hospital": "기관명 확인",
+      "title": "대교뉴이프 데이케어센터 광주점전남광주 북구 전체 노인주간보호센터에서 물리치료사를 채용합니다 2027.01.31 마감",
+      "region": "광주점",
+      "field": "요양/센터",
+      "salary": "협의",
+      "career": "신입·경력",
+      "workType": "",
+      "tags": [],
+      "dday": "상시채용",
+      "date": "2026-12-29",
+      "url": "https://www.alba.co.kr/job/Detail?adid=148904130&listmenucd=SEARCH"
+    },
+    {
+      "id": "alba-c6bf9fdc7f",
+      "source": "알바천국",
+      "hospital": "기관명 확인",
+      "title": "정다운요양병원전남광주 목포시 전체 요양병원 물리치료사 모집 경력무관신입가능 2027.02.23 마감",
+      "region": "전남광주",
+      "field": "요양/센터",
+      "salary": "협의",
+      "career": "신입·경력",
+      "workType": "",
+      "tags": [
+        "신입가능"
+      ],
+      "dday": "상시채용",
+      "date": "2026-12-29",
+      "url": "https://www.alba.co.kr/job/Detail?adid=148903268&listmenucd=SEARCH"
+    },
+    {
+      "id": "alba-9c5ad0a281",
+      "source": "알바천국",
+      "hospital": "기관명 확인",
+      "title": "한○○(남자 , 28세)",
+      "region": "상세 확인",
+      "field": "근골격계",
+      "salary": "협의",
+      "career": "신입·경력",
+      "workType": "",
+      "tags": [],
+      "dday": "상시채용",
+      "date": "2026-12-29",
+      "url": "https://www.alba.co.kr/resume/Detail?adid=21261897"
+    },
+    {
+      "id": "alba-46947caf53",
+      "source": "알바천국",
+      "hospital": "기관명 확인",
+      "title": "이○○(여자 , 30세)",
+      "region": "상세 확인",
+      "field": "근골격계",
+      "salary": "협의",
+      "career": "신입·경력",
+      "workType": "",
+      "tags": [],
+      "dday": "상시채용",
+      "date": "2026-12-29",
+      "url": "https://www.alba.co.kr/resume/Detail?adid=21566815"
+    },
+    {
+      "id": "alba-a3efd78922",
+      "source": "알바천국",
+      "hospital": "기관명 확인",
+      "title": "권○○(여자 , 32세)",
+      "region": "상세 확인",
+      "field": "근골격계",
+      "salary": "협의",
+      "career": "신입·경력",
+      "workType": "",
+      "tags": [],
+      "dday": "상시채용",
+      "date": "2026-12-29",
+      "url": "https://www.alba.co.kr/resume/Detail?adid=21562432"
+    },
+    {
+      "id": "alba-d74ead67dc",
+      "source": "알바천국",
+      "hospital": "기관명 확인",
+      "title": "차○○(남자 , 35세)",
+      "region": "상세 확인",
+      "field": "근골격계",
+      "salary": "협의",
+      "career": "신입·경력",
+      "workType": "",
+      "tags": [],
+      "dday": "상시채용",
+      "date": "2026-12-29",
+      "url": "https://www.alba.co.kr/resume/Detail?adid=21605714"
+    },
+    {
+      "id": "alba-c4414b8088",
+      "source": "알바천국",
+      "hospital": "기관명 확인",
+      "title": "정○○(남자 , 43세)",
+      "region": "상세 확인",
+      "field": "근골격계",
+      "salary": "협의",
+      "career": "신입·경력",
+      "workType": "",
+      "tags": [],
+      "dday": "상시채용",
+      "date": "2026-12-29",
+      "url": "https://www.alba.co.kr/resume/Detail?adid=21494052"
+    },
+    {
+      "id": "alba-6f2fb172e5",
+      "source": "알바천국",
+      "hospital": "기관명 확인",
+      "title": "윤○○(남자 , 22세)",
+      "region": "상세 확인",
+      "field": "근골격계",
+      "salary": "협의",
+      "career": "신입·경력",
+      "workType": "",
+      "tags": [],
+      "dday": "상시채용",
+      "date": "2026-12-29",
+      "url": "https://www.alba.co.kr/resume/Detail?adid=20945180"
+    },
+    {
+      "id": "alba-bbaa3b2b28",
+      "source": "알바천국",
+      "hospital": "기관명 확인",
+      "title": "이○○(남자 , 47세)",
+      "region": "상세 확인",
+      "field": "근골격계",
+      "salary": "협의",
+      "career": "신입·경력",
+      "workType": "",
+      "tags": [],
+      "dday": "상시채용",
+      "date": "2026-12-29",
+      "url": "https://www.alba.co.kr/resume/Detail?adid=21148058"
+    },
+    {
+      "id": "alba-9276009a9a",
+      "source": "알바천국",
+      "hospital": "기관명 확인",
+      "title": "강○○(남자 , 26세)",
+      "region": "상세 확인",
+      "field": "근골격계",
+      "salary": "협의",
+      "career": "신입·경력",
+      "workType": "",
+      "tags": [],
+      "dday": "상시채용",
+      "date": "2026-12-29",
+      "url": "https://www.alba.co.kr/resume/Detail?adid=21565883"
+    },
+    {
+      "id": "alba-96c2d5855f",
+      "source": "알바천국",
+      "hospital": "기관명 확인",
+      "title": "배○○(여자 , 36세)",
+      "region": "상세 확인",
+      "field": "근골격계",
+      "salary": "협의",
+      "career": "신입·경력",
+      "workType": "",
+      "tags": [],
+      "dday": "상시채용",
+      "date": "2026-12-29",
+      "url": "https://www.alba.co.kr/resume/Detail?adid=21521025"
+    },
+    {
+      "id": "alba-8e15fc4701",
+      "source": "알바천국",
+      "hospital": "기관명 확인",
+      "title": "박○○(여자 , 30세)",
+      "region": "상세 확인",
+      "field": "근골격계",
+      "salary": "협의",
+      "career": "신입·경력",
+      "workType": "",
+      "tags": [],
+      "dday": "상시채용",
+      "date": "2026-12-29",
+      "url": "https://www.alba.co.kr/resume/Detail?adid=21751959"
+    },
     {
       "id": "saramin-2b443bd282",
       "source": "사람인",
@@ -1702,23 +2753,6 @@
       "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50446297?Oem_Code=C1&logpath=1&stext=%EB%AC%BC%EB%A6%AC%EC%B9%98%EB%A3%8C%EC%82%AC&listno=20&sc=630&traceId=ce3ea243d18957862f953efda018e24f"
     },
     {
-      "id": "incruit-7931661835",
-      "source": "인크루트",
-      "hospital": "(복)희망나눔재단",
-      "title": "작업치료사 또는 물리치료사 모집",
-      "region": "충남",
-      "field": "근골격계",
-      "salary": "면접 후 결정",
-      "career": "신입·경력",
-      "workType": "",
-      "tags": [
-        "신입가능"
-      ],
-      "dday": "채용시",
-      "date": "2026-12-28",
-      "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612150001890&src=etc*search"
-    },
-    {
       "id": "incruit-67424af200",
       "source": "인크루트",
       "hospital": "포그니 재활실버케어",
@@ -1734,276 +2768,6 @@
       "dday": "채용시",
       "date": "2026-12-28",
       "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612140002519&src=etc*search"
-    },
-    {
-      "id": "incruit-3de53bc476",
-      "source": "인크루트",
-      "hospital": "새봄의원",
-      "title": "물리치료사",
-      "region": "전북",
-      "field": "근골격계",
-      "salary": "면접 후 결정",
-      "career": "신입·경력",
-      "workType": "",
-      "tags": [
-        "신입가능"
-      ],
-      "dday": "채용시",
-      "date": "2026-12-28",
-      "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612140004107&src=etc*search"
-    },
-    {
-      "id": "incruit-2daacf3131",
-      "source": "인크루트",
-      "hospital": "건강돌봄주야간보호센터",
-      "title": "노인주간보호센터 물리치료사, 작업치료사, 운동치료사 구인공고",
-      "region": "경기",
-      "field": "신경계",
-      "salary": "면접 후 결정",
-      "career": "신입·경력",
-      "workType": "",
-      "tags": [
-        "신입가능"
-      ],
-      "dday": "~12.31",
-      "date": "2026-12-28",
-      "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612150003062&src=etc*search"
-    },
-    {
-      "id": "incruit-852a6462e0",
-      "source": "인크루트",
-      "hospital": "의정부재활요양원",
-      "title": "물리치료사 모집",
-      "region": "의정부재활요양원",
-      "field": "요양/센터",
-      "salary": "면접 후 결정",
-      "career": "신입·경력",
-      "workType": "",
-      "tags": [],
-      "dday": "채용시",
-      "date": "2026-12-28",
-      "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612140001324&src=etc*search"
-    },
-    {
-      "id": "incruit-1bcdaa29e2",
-      "source": "인크루트",
-      "hospital": "씨앤디의료소비자생활협동조합",
-      "title": "물리치료사 채용공고",
-      "region": "경남",
-      "field": "근골격계",
-      "salary": "면접 후 결정",
-      "career": "신입·경력",
-      "workType": "",
-      "tags": [
-        "신입가능"
-      ],
-      "dday": "채용시",
-      "date": "2026-12-28",
-      "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612220003023&src=etc*search"
-    },
-    {
-      "id": "incruit-4455facced",
-      "source": "인크루트",
-      "hospital": "앨리스 인서울 요양원",
-      "title": "물리치료사 모집공고",
-      "region": "서울",
-      "field": "요양/센터",
-      "salary": "면접 후 결정",
-      "career": "신입·경력",
-      "workType": "",
-      "tags": [
-        "신입가능"
-      ],
-      "dday": "~12.30",
-      "date": "2026-12-28",
-      "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612150003015&src=etc*search"
-    },
-    {
-      "id": "incruit-3449b8192c",
-      "source": "인크루트",
-      "hospital": "우성재활의학과의원",
-      "title": "물리치료사구인",
-      "region": "강원",
-      "field": "근골격계",
-      "salary": "면접 후 결정",
-      "career": "신입·경력",
-      "workType": "",
-      "tags": [
-        "신입가능"
-      ],
-      "dday": "~01.20",
-      "date": "2026-12-28",
-      "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612180000498&src=etc*search"
-    },
-    {
-      "id": "incruit-3175e2a2d9",
-      "source": "인크루트",
-      "hospital": "의료법인 대화의료재단 원주효요양원",
-      "title": "물리치료사 또는 작업치료사 구인합니다.",
-      "region": "강원",
-      "field": "요양/센터",
-      "salary": "면접 후 결정",
-      "career": "신입·경력",
-      "workType": "",
-      "tags": [
-        "신입가능"
-      ],
-      "dday": "~01.06",
-      "date": "2026-12-28",
-      "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612230003030&src=etc*search"
-    },
-    {
-      "id": "incruit-5334f6dd83",
-      "source": "인크루트",
-      "hospital": "오신경외과의원",
-      "title": "물리치료사 모집",
-      "region": "전남광주",
-      "field": "근골격계",
-      "salary": "면접 후 결정",
-      "career": "신입·경력",
-      "workType": "",
-      "tags": [
-        "신입가능"
-      ],
-      "dday": "채용시",
-      "date": "2026-12-28",
-      "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612230002480&src=etc*search"
-    },
-    {
-      "id": "incruit-55c2c91c42",
-      "source": "인크루트",
-      "hospital": "한빛마을",
-      "title": "물리치료사 모집합니다.",
-      "region": "강원",
-      "field": "근골격계",
-      "salary": "면접 후 결정",
-      "career": "신입·경력",
-      "workType": "",
-      "tags": [
-        "신입가능"
-      ],
-      "dday": "~12.30",
-      "date": "2026-12-28",
-      "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612160000636&src=etc*search"
-    },
-    {
-      "id": "incruit-ee523fd007",
-      "source": "인크루트",
-      "hospital": "사회복지법인내원마하병원",
-      "title": "마하재활병원 물리치료사 채용",
-      "region": "경남",
-      "field": "신경계",
-      "salary": "면접 후 결정",
-      "career": "신입·경력",
-      "workType": "",
-      "tags": [
-        "신입가능"
-      ],
-      "dday": "채용시",
-      "date": "2026-12-28",
-      "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612210002233&src=etc*search"
-    },
-    {
-      "id": "incruit-c4b988ad02",
-      "source": "인크루트",
-      "hospital": "늘봄시니어케어센터",
-      "title": "요양시설 물리치료사 구인",
-      "region": "서울",
-      "field": "요양/센터",
-      "salary": "면접 후 결정",
-      "career": "신입·경력",
-      "workType": "",
-      "tags": [
-        "신입가능"
-      ],
-      "dday": "~12.31",
-      "date": "2026-12-28",
-      "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612160002733&src=etc*search"
-    },
-    {
-      "id": "incruit-0916efe09f",
-      "source": "인크루트",
-      "hospital": "엠마우스요양병원",
-      "title": "엠마우스 요양병원 물리치료사 및 작업치료사 구인합니다.",
-      "region": "경남",
-      "field": "요양/센터",
-      "salary": "면접 후 결정",
-      "career": "신입·경력",
-      "workType": "",
-      "tags": [
-        "신입가능"
-      ],
-      "dday": "~12.31",
-      "date": "2026-12-28",
-      "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612150001298&src=etc*search"
-    },
-    {
-      "id": "incruit-95b0736dba",
-      "source": "인크루트",
-      "hospital": "의료법인삼산의료재단원주그린병원",
-      "title": "삼산병원 물리치료사 채용",
-      "region": "강원",
-      "field": "근골격계",
-      "salary": "면접 후 결정",
-      "career": "신입·경력",
-      "workType": "",
-      "tags": [
-        "신입가능"
-      ],
-      "dday": "채용시",
-      "date": "2026-12-28",
-      "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612220002171&src=etc*search"
-    },
-    {
-      "id": "incruit-23bc6119f5",
-      "source": "인크루트",
-      "hospital": "삼성연합의원",
-      "title": "삼성연합의원 물리치료사 채용",
-      "region": "경북",
-      "field": "근골격계",
-      "salary": "면접 후 결정",
-      "career": "신입·경력",
-      "workType": "",
-      "tags": [
-        "신입가능"
-      ],
-      "dday": "채용시",
-      "date": "2026-12-28",
-      "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612180003202&src=etc*search"
-    },
-    {
-      "id": "incruit-b420902d25",
-      "source": "인크루트",
-      "hospital": "해든 통영 프리미엄요양원",
-      "title": "물리치료사및 작업치료사 모집합니다.[통영고용센터 채용대행]",
-      "region": "경남",
-      "field": "요양/센터",
-      "salary": "면접 후 결정",
-      "career": "신입·경력",
-      "workType": "",
-      "tags": [
-        "신입가능"
-      ],
-      "dday": "채용시",
-      "date": "2026-12-28",
-      "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612180002270&src=etc*search"
-    },
-    {
-      "id": "incruit-75ff77a410",
-      "source": "인크루트",
-      "hospital": "늘봄재활요양병원",
-      "title": "2027 신규 물리치료사 모집",
-      "region": "제주",
-      "field": "요양/센터",
-      "salary": "면접 후 결정",
-      "career": "신입·경력",
-      "workType": "",
-      "tags": [
-        "신입가능"
-      ],
-      "dday": "채용시",
-      "date": "2026-12-28",
-      "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612180002401&src=etc*search"
     },
     {
       "id": "incruit-d93e7dbd88",
@@ -2023,108 +2787,6 @@
       "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2611300003177&src=etc*search"
     },
     {
-      "id": "incruit-10206c3855",
-      "source": "인크루트",
-      "hospital": "와부데이케어센터",
-      "title": "물리치료사를 모집합니다.",
-      "region": "경기",
-      "field": "요양/센터",
-      "salary": "면접 후 결정",
-      "career": "신입·경력",
-      "workType": "",
-      "tags": [
-        "신입가능"
-      ],
-      "dday": "채용시",
-      "date": "2026-12-28",
-      "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612210001842&src=etc*search"
-    },
-    {
-      "id": "incruit-80857e869a",
-      "source": "인크루트",
-      "hospital": "의료법인희연의료재단희연병원",
-      "title": "2027 희연재활병원 물리치료사 채용",
-      "region": "경남",
-      "field": "신경계",
-      "salary": "면접 후 결정",
-      "career": "신입·경력",
-      "workType": "",
-      "tags": [
-        "신입가능"
-      ],
-      "dday": "~01.05",
-      "date": "2026-12-28",
-      "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612220003549&src=etc*search"
-    },
-    {
-      "id": "incruit-34a4a8f8a8",
-      "source": "인크루트",
-      "hospital": "날마다청춘노인복지센터",
-      "title": "주간보호 물리치료사 채용",
-      "region": "충남",
-      "field": "요양/센터",
-      "salary": "면접 후 결정",
-      "career": "신입·경력",
-      "workType": "",
-      "tags": [
-        "신입가능"
-      ],
-      "dday": "채용시",
-      "date": "2026-12-28",
-      "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612170002939&src=etc*search"
-    },
-    {
-      "id": "incruit-f95dfe4c3f",
-      "source": "인크루트",
-      "hospital": "화성꽃피는요양원",
-      "title": "화성꽃피는요양원 물리치료사, 작업치료사 선생님 모집",
-      "region": "화성꽃피는요양원",
-      "field": "요양/센터",
-      "salary": "면접 후 결정",
-      "career": "신입·경력",
-      "workType": "",
-      "tags": [
-        "신입가능"
-      ],
-      "dday": "~01.18",
-      "date": "2026-12-28",
-      "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612180001024&src=etc*search"
-    },
-    {
-      "id": "incruit-deac82a888",
-      "source": "인크루트",
-      "hospital": "한가족 노인주간보호센터",
-      "title": "한가족 노인주간보호센터 물리치료사, 작업치료사 채용 공고",
-      "region": "충남",
-      "field": "요양/센터",
-      "salary": "면접 후 결정",
-      "career": "신입·경력",
-      "workType": "",
-      "tags": [
-        "신입가능"
-      ],
-      "dday": "채용시",
-      "date": "2026-12-28",
-      "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612140003384&src=etc*search"
-    },
-    {
-      "id": "incruit-f19435b984",
-      "source": "인크루트",
-      "hospital": "봄 주간보호센터",
-      "title": "봄주간보호센터 물리치료사 구인",
-      "region": "전북",
-      "field": "요양/센터",
-      "salary": "면접 후 결정",
-      "career": "신입·경력",
-      "workType": "",
-      "tags": [
-        "신입가능"
-      ],
-      "dday": "채용시",
-      "date": "2026-12-28",
-      "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612140002764&src=etc*search"
-    },
-    {
       "id": "alba-7992574787",
       "source": "알바천국",
       "hospital": "기관명 확인",
@@ -2138,53 +2800,6 @@
       "dday": "상시채용",
       "date": "2026-12-28",
       "url": "https://www.alba.co.kr/job/Detail?adid=148897932&listmenucd=SEARCH"
-    },
-    {
-      "id": "alba-7a2ce231d6",
-      "source": "알바천국",
-      "hospital": "기관명 확인",
-      "title": "흥업요양원강원 원주시 전체 흥업요양원에서 어르신을 섬겨주실 물리치료사 선생님을 모십니다 2027.01.23 마감",
-      "region": "강원",
-      "field": "요양/센터",
-      "salary": "협의",
-      "career": "신입·경력",
-      "workType": "",
-      "tags": [],
-      "dday": "상시채용",
-      "date": "2026-12-28",
-      "url": "https://www.alba.co.kr/job/Detail?adid=148904333&listmenucd=SEARCH"
-    },
-    {
-      "id": "alba-55e6f7c7a3",
-      "source": "알바천국",
-      "hospital": "기관명 확인",
-      "title": "대교뉴이프 데이케어센터 광주점전남광주 북구 전체 노인주간보호센터에서 물리치료사를 채용합니다 2027.01.31 마감",
-      "region": "광주점",
-      "field": "요양/센터",
-      "salary": "협의",
-      "career": "신입·경력",
-      "workType": "",
-      "tags": [],
-      "dday": "상시채용",
-      "date": "2026-12-28",
-      "url": "https://www.alba.co.kr/job/Detail?adid=148904130&listmenucd=SEARCH"
-    },
-    {
-      "id": "alba-c6bf9fdc7f",
-      "source": "알바천국",
-      "hospital": "기관명 확인",
-      "title": "정다운요양병원전남광주 목포시 전체 요양병원 물리치료사 모집 경력무관신입가능 2027.02.23 마감",
-      "region": "전남광주",
-      "field": "요양/센터",
-      "salary": "협의",
-      "career": "신입·경력",
-      "workType": "",
-      "tags": [
-        "신입가능"
-      ],
-      "dday": "상시채용",
-      "date": "2026-12-28",
-      "url": "https://www.alba.co.kr/job/Detail?adid=148903268&listmenucd=SEARCH"
     },
     {
       "id": "alba-3f569e31cd",
@@ -2275,156 +2890,6 @@
       "dday": "상시채용",
       "date": "2026-12-28",
       "url": "https://www.alba.co.kr/job/Detail?adid=148885784&listmenucd=SEARCH"
-    },
-    {
-      "id": "alba-9c5ad0a281",
-      "source": "알바천국",
-      "hospital": "기관명 확인",
-      "title": "한○○(남자 , 28세)",
-      "region": "상세 확인",
-      "field": "근골격계",
-      "salary": "협의",
-      "career": "신입·경력",
-      "workType": "",
-      "tags": [],
-      "dday": "상시채용",
-      "date": "2026-12-28",
-      "url": "https://www.alba.co.kr/resume/Detail?adid=21261897"
-    },
-    {
-      "id": "alba-46947caf53",
-      "source": "알바천국",
-      "hospital": "기관명 확인",
-      "title": "이○○(여자 , 30세)",
-      "region": "상세 확인",
-      "field": "근골격계",
-      "salary": "협의",
-      "career": "신입·경력",
-      "workType": "",
-      "tags": [],
-      "dday": "상시채용",
-      "date": "2026-12-28",
-      "url": "https://www.alba.co.kr/resume/Detail?adid=21566815"
-    },
-    {
-      "id": "alba-a3efd78922",
-      "source": "알바천국",
-      "hospital": "기관명 확인",
-      "title": "권○○(여자 , 32세)",
-      "region": "상세 확인",
-      "field": "근골격계",
-      "salary": "협의",
-      "career": "신입·경력",
-      "workType": "",
-      "tags": [],
-      "dday": "상시채용",
-      "date": "2026-12-28",
-      "url": "https://www.alba.co.kr/resume/Detail?adid=21562432"
-    },
-    {
-      "id": "alba-d74ead67dc",
-      "source": "알바천국",
-      "hospital": "기관명 확인",
-      "title": "차○○(남자 , 35세)",
-      "region": "상세 확인",
-      "field": "근골격계",
-      "salary": "협의",
-      "career": "신입·경력",
-      "workType": "",
-      "tags": [],
-      "dday": "상시채용",
-      "date": "2026-12-28",
-      "url": "https://www.alba.co.kr/resume/Detail?adid=21605714"
-    },
-    {
-      "id": "alba-c4414b8088",
-      "source": "알바천국",
-      "hospital": "기관명 확인",
-      "title": "정○○(남자 , 43세)",
-      "region": "상세 확인",
-      "field": "근골격계",
-      "salary": "협의",
-      "career": "신입·경력",
-      "workType": "",
-      "tags": [],
-      "dday": "상시채용",
-      "date": "2026-12-28",
-      "url": "https://www.alba.co.kr/resume/Detail?adid=21494052"
-    },
-    {
-      "id": "alba-6f2fb172e5",
-      "source": "알바천국",
-      "hospital": "기관명 확인",
-      "title": "윤○○(남자 , 22세)",
-      "region": "상세 확인",
-      "field": "근골격계",
-      "salary": "협의",
-      "career": "신입·경력",
-      "workType": "",
-      "tags": [],
-      "dday": "상시채용",
-      "date": "2026-12-28",
-      "url": "https://www.alba.co.kr/resume/Detail?adid=20945180"
-    },
-    {
-      "id": "alba-bbaa3b2b28",
-      "source": "알바천국",
-      "hospital": "기관명 확인",
-      "title": "이○○(남자 , 47세)",
-      "region": "상세 확인",
-      "field": "근골격계",
-      "salary": "협의",
-      "career": "신입·경력",
-      "workType": "",
-      "tags": [],
-      "dday": "상시채용",
-      "date": "2026-12-28",
-      "url": "https://www.alba.co.kr/resume/Detail?adid=21148058"
-    },
-    {
-      "id": "alba-96c2d5855f",
-      "source": "알바천국",
-      "hospital": "기관명 확인",
-      "title": "배○○(여자 , 36세)",
-      "region": "상세 확인",
-      "field": "근골격계",
-      "salary": "협의",
-      "career": "신입·경력",
-      "workType": "",
-      "tags": [],
-      "dday": "상시채용",
-      "date": "2026-12-28",
-      "url": "https://www.alba.co.kr/resume/Detail?adid=21521025"
-    },
-    {
-      "id": "alba-9276009a9a",
-      "source": "알바천국",
-      "hospital": "기관명 확인",
-      "title": "강○○(남자 , 26세)",
-      "region": "상세 확인",
-      "field": "근골격계",
-      "salary": "협의",
-      "career": "신입·경력",
-      "workType": "",
-      "tags": [],
-      "dday": "상시채용",
-      "date": "2026-12-28",
-      "url": "https://www.alba.co.kr/resume/Detail?adid=21565883"
-    },
-    {
-      "id": "alba-8e15fc4701",
-      "source": "알바천국",
-      "hospital": "기관명 확인",
-      "title": "박○○(여자 , 30세)",
-      "region": "상세 확인",
-      "field": "근골격계",
-      "salary": "협의",
-      "career": "신입·경력",
-      "workType": "",
-      "tags": [],
-      "dday": "상시채용",
-      "date": "2026-12-28",
-      "url": "https://www.alba.co.kr/resume/Detail?adid=21751959"
     },
     {
       "id": "saramin-700ce254a8",
@@ -2859,494 +3324,6 @@
       "dday": "상시채용",
       "date": "2026-12-28",
       "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55935706&location=ts&searchword=%EB%AC%BC%EB%A6%AC%EC%B9%98%EB%A3%8C%EC%82%AC&searchType=search&paid_fl=n&search_uuid=6d8fad0e-e67e-41f7-a373-ef3cbc313a5c"
-    },
-    {
-      "id": "saramin-de18b946bb",
-      "source": "사람인",
-      "hospital": "오케이정형외과",
-      "title": "2027 대연동 정형외과 도수치료사 경력직 채용",
-      "region": "부산 남구",
-      "field": "도수",
-      "salary": "면접 후 결정",
-      "career": "경력",
-      "workType": "정규직",
-      "tags": [
-        "신입가능"
-      ],
-      "dday": "~ 01/25(월)",
-      "date": "2026-12-28",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55935622&location=ts&searchword=%EB%AC%BC%EB%A6%AC%EC%B9%98%EB%A3%8C%EC%82%AC&searchType=search&paid_fl=n&search_uuid=6d8fad0e-e67e-41f7-a373-ef3cbc313a5c"
-    },
-    {
-      "id": "saramin-15fdcec8c8",
-      "source": "사람인",
-      "hospital": "jin운동센터",
-      "title": "평택(송탄)에서 재활운동센터에서 선생님 모십니다.",
-      "region": "경기 평택시",
-      "field": "근골격계",
-      "salary": "면접 후 결정",
-      "career": "경력 5~17년",
-      "workType": "정규직",
-      "tags": [
-        "신입가능"
-      ],
-      "dday": "~ 01/25(월)",
-      "date": "2026-12-28",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55935602&location=ts&searchword=%EB%AC%BC%EB%A6%AC%EC%B9%98%EB%A3%8C%EC%82%AC&searchType=search&paid_fl=n&search_uuid=6d8fad0e-e67e-41f7-a373-ef3cbc313a5c"
-    },
-    {
-      "id": "saramin-f308e4ce3e",
-      "source": "사람인",
-      "hospital": "탑커리어인사이트",
-      "title": "하이닉스협력사 반도체장비 품질 5년이상",
-      "region": "경기 용인시 기흥구",
-      "field": "근골격계",
-      "salary": "면접 후 결정",
-      "career": "경력5년↑",
-      "workType": "정규직",
-      "tags": [],
-      "dday": "~ 01/01(금)",
-      "date": "2026-12-28",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55935172&location=ts&searchword=%EB%AC%BC%EB%A6%AC%EC%B9%98%EB%A3%8C%EC%82%AC&searchType=search&paid_fl=n&search_uuid=6d8fad0e-e67e-41f7-a373-ef3cbc313a5c"
-    },
-    {
-      "id": "saramin-acfee1351c",
-      "source": "사람인",
-      "hospital": "(주)다온더케어",
-      "title": "[급구] 거제) 다온더케어 방문 재활운동 물리/작업치료사 모집",
-      "region": "경남 창원시 의창구",
-      "field": "근골격계",
-      "salary": "면접 후 결정",
-      "career": "경력1년↑",
-      "workType": "프리랜서",
-      "tags": [],
-      "dday": "~ 02/24(수)",
-      "date": "2026-12-28",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55935120&location=ts&searchword=%EB%AC%BC%EB%A6%AC%EC%B9%98%EB%A3%8C%EC%82%AC&searchType=search&paid_fl=n&search_uuid=6d8fad0e-e67e-41f7-a373-ef3cbc313a5c"
-    },
-    {
-      "id": "saramin-42a14fab2e",
-      "source": "사람인",
-      "hospital": "주식회사알에스웰니스",
-      "title": "[마포점] 리커버리 스트레칭 코치 채용(트레이너·필라테스강사)",
-      "region": "서울 마포구",
-      "field": "스포츠",
-      "salary": "면접 후 결정",
-      "career": "경력무관",
-      "workType": "프리랜서",
-      "tags": [
-        "신입가능"
-      ],
-      "dday": "~ 01/26(화)",
-      "date": "2026-12-28",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55934995&location=ts&searchword=%EB%AC%BC%EB%A6%AC%EC%B9%98%EB%A3%8C%EC%82%AC&searchType=search&paid_fl=n&search_uuid=6d8fad0e-e67e-41f7-a373-ef3cbc313a5c"
-    },
-    {
-      "id": "saramin-0d42a6cba6",
-      "source": "사람인",
-      "hospital": "리커버리스트레칭마린시티점",
-      "title": "[마린시티점] 리커버리 스트레칭 코치 채용(트레이너·필라테스)",
-      "region": "부산 해운대구",
-      "field": "스포츠",
-      "salary": "면접 후 결정",
-      "career": "경력무관",
-      "workType": "프리랜서",
-      "tags": [
-        "신입가능"
-      ],
-      "dday": "~ 01/26(화)",
-      "date": "2026-12-28",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55934986&location=ts&searchword=%EB%AC%BC%EB%A6%AC%EC%B9%98%EB%A3%8C%EC%82%AC&searchType=search&paid_fl=n&search_uuid=6d8fad0e-e67e-41f7-a373-ef3cbc313a5c"
-    },
-    {
-      "id": "saramin-3623cb5f51",
-      "source": "사람인",
-      "hospital": "이수으뜸한의원",
-      "title": "[연봉 3000만 이상/주 3.5일] 이수역 1분 한의원 간호조무사",
-      "region": "서울 서초구",
-      "field": "근골격계",
-      "salary": "면접 후 결정",
-      "career": "경력무관",
-      "workType": "계약직",
-      "tags": [
-        "신입가능"
-      ],
-      "dday": "채용시",
-      "date": "2026-12-28",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55934940&location=ts&searchword=%EB%AC%BC%EB%A6%AC%EC%B9%98%EB%A3%8C%EC%82%AC&searchType=search&paid_fl=n&search_uuid=6d8fad0e-e67e-41f7-a373-ef3cbc313a5c"
-    },
-    {
-      "id": "saramin-cbc118578e",
-      "source": "사람인",
-      "hospital": "누아한의원",
-      "title": "누아한의원 간호조무사 아르바이트 모집 (매주 수 12시~20시)",
-      "region": "서울 강남구",
-      "field": "근골격계",
-      "salary": "면접 후 결정",
-      "career": "경력무관",
-      "workType": "아르바이트",
-      "tags": [
-        "신입가능"
-      ],
-      "dday": "~ 01/25(월)",
-      "date": "2026-12-28",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55934896&location=ts&searchword=%EB%AC%BC%EB%A6%AC%EC%B9%98%EB%A3%8C%EC%82%AC&searchType=search&paid_fl=n&search_uuid=6d8fad0e-e67e-41f7-a373-ef3cbc313a5c"
-    },
-    {
-      "id": "saramin-847546fa35",
-      "source": "사람인",
-      "hospital": "설담한의원",
-      "title": "[간호조무사] 주4/5일-2750~3250/불당동 한의원,데스크",
-      "region": "충남 천안시 서북구",
-      "field": "근골격계",
-      "salary": "면접 후 결정",
-      "career": "경력1년↑",
-      "workType": "정규직",
-      "tags": [],
-      "dday": "~ 01/25(월)",
-      "date": "2026-12-28",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55934856&location=ts&searchword=%EB%AC%BC%EB%A6%AC%EC%B9%98%EB%A3%8C%EC%82%AC&searchType=search&paid_fl=n&search_uuid=6d8fad0e-e67e-41f7-a373-ef3cbc313a5c"
-    },
-    {
-      "id": "saramin-e15a791c59",
-      "source": "사람인",
-      "hospital": "연세와이재활의학과",
-      "title": "연세Y재활의학과에서 원무과 선생님을 모십니다.",
-      "region": "경기 광주시",
-      "field": "근골격계",
-      "salary": "면접 후 결정",
-      "career": "경력무관",
-      "workType": "정규직",
-      "tags": [
-        "신입가능"
-      ],
-      "dday": "~ 01/25(월)",
-      "date": "2026-12-28",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55934778&location=ts&searchword=%EB%AC%BC%EB%A6%AC%EC%B9%98%EB%A3%8C%EC%82%AC&searchType=search&paid_fl=n&search_uuid=6d8fad0e-e67e-41f7-a373-ef3cbc313a5c"
-    },
-    {
-      "id": "saramin-5f35002ecb",
-      "source": "사람인",
-      "hospital": "중앙동물메디컬센터",
-      "title": "중앙동물메디컬센터 수의테크니션(동물간호사) 채용 - 신입·경",
-      "region": "서울 강남구",
-      "field": "근골격계",
-      "salary": "면접 후 결정",
-      "career": "신입·경력",
-      "workType": "정규직",
-      "tags": [
-        "신입가능"
-      ],
-      "dday": "~ 01/10(일)",
-      "date": "2026-12-28",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55934708&location=ts&searchword=%EB%AC%BC%EB%A6%AC%EC%B9%98%EB%A3%8C%EC%82%AC&searchType=search&paid_fl=n&search_uuid=6d8fad0e-e67e-41f7-a373-ef3cbc313a5c"
-    },
-    {
-      "id": "saramin-50c590f755",
-      "source": "사람인",
-      "hospital": "가뿐한한의원",
-      "title": "[가뿐한한의원] 환자지원팀에서 함께 근무할 직원을 채용합니다.",
-      "region": "경기 의정부시",
-      "field": "근골격계",
-      "salary": "면접 후 결정",
-      "career": "경력무관",
-      "workType": "정규직·아르바이트",
-      "tags": [
-        "신입가능"
-      ],
-      "dday": "~ 01/25(월)",
-      "date": "2026-12-28",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55934691&location=ts&searchword=%EB%AC%BC%EB%A6%AC%EC%B9%98%EB%A3%8C%EC%82%AC&searchType=search&paid_fl=n&search_uuid=6d8fad0e-e67e-41f7-a373-ef3cbc313a5c"
-    },
-    {
-      "id": "saramin-91fc602fb9",
-      "source": "사람인",
-      "hospital": "호랑이부부한의원",
-      "title": "[주5일] 피부관리사(경력직) 채용",
-      "region": "경남 양산시",
-      "field": "근골격계",
-      "salary": "면접 후 결정",
-      "career": "경력1년↑",
-      "workType": "정규직",
-      "tags": [
-        "신입가능",
-        "주5일"
-      ],
-      "dday": "~ 01/25(월)",
-      "date": "2026-12-28",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55934678&location=ts&searchword=%EB%AC%BC%EB%A6%AC%EC%B9%98%EB%A3%8C%EC%82%AC&searchType=search&paid_fl=n&search_uuid=6d8fad0e-e67e-41f7-a373-ef3cbc313a5c"
-    },
-    {
-      "id": "saramin-095b86551b",
-      "source": "사람인",
-      "hospital": "불로연합정형외과의원",
-      "title": "불로연합정형외과의원에서 물리치료사 선생님을 모셔요",
-      "region": "대구 동구",
-      "field": "근골격계",
-      "salary": "면접 후 결정",
-      "career": "경력무관",
-      "workType": "정규직",
-      "tags": [
-        "신입가능"
-      ],
-      "dday": "~ 01/25(월)",
-      "date": "2026-12-28",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55934642&location=ts&searchword=%EB%AC%BC%EB%A6%AC%EC%B9%98%EB%A3%8C%EC%82%AC&searchType=search&paid_fl=n&search_uuid=6d8fad0e-e67e-41f7-a373-ef3cbc313a5c"
-    },
-    {
-      "id": "saramin-82af3d54f8",
-      "source": "사람인",
-      "hospital": "서산튼튼마취통증의학과의원",
-      "title": "[서산튼튼마취통증의학과]물리치료사 채용모집 공고",
-      "region": "충남 서산시",
-      "field": "근골격계",
-      "salary": "면접 후 결정",
-      "career": "경력무관",
-      "workType": "정규직",
-      "tags": [
-        "신입가능"
-      ],
-      "dday": "~ 01/25(월)",
-      "date": "2026-12-28",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55934602&location=ts&searchword=%EB%AC%BC%EB%A6%AC%EC%B9%98%EB%A3%8C%EC%82%AC&searchType=search&paid_fl=n&search_uuid=9ce0ef4e-90f7-4c60-a87a-a76f5d027442"
-    },
-    {
-      "id": "saramin-6e351e0a9d",
-      "source": "사람인",
-      "hospital": "계양연세365정형외과의원",
-      "title": "메뉴얼/충격파인센/주5일+법정연차[계양구,계산역]물리치료사",
-      "region": "인천 계양구",
-      "field": "도수",
-      "salary": "면접 후 결정",
-      "career": "경력무관",
-      "workType": "계약직",
-      "tags": [
-        "신입가능",
-        "주5일",
-        "인센티브"
-      ],
-      "dday": "~ 01/25(월)",
-      "date": "2026-12-28",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55934523&location=ts&searchword=%EB%AC%BC%EB%A6%AC%EC%B9%98%EB%A3%8C%EC%82%AC&searchType=search&paid_fl=n&search_uuid=9ce0ef4e-90f7-4c60-a87a-a76f5d027442"
-    },
-    {
-      "id": "saramin-57050aafb6",
-      "source": "사람인",
-      "hospital": "서울척척마취통증의학과의원울산",
-      "title": "[간호조무사] 경력 모집 울산 마취 통증의학과",
-      "region": "울산 남구",
-      "field": "근골격계",
-      "salary": "면접 후 결정",
-      "career": "경력",
-      "workType": "정규직",
-      "tags": [
-        "신입가능"
-      ],
-      "dday": "~ 01/25(월)",
-      "date": "2026-12-28",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55934508&location=ts&searchword=%EB%AC%BC%EB%A6%AC%EC%B9%98%EB%A3%8C%EC%82%AC&searchType=search&paid_fl=n&search_uuid=9ce0ef4e-90f7-4c60-a87a-a76f5d027442"
-    },
-    {
-      "id": "saramin-c96c3564e2",
-      "source": "사람인",
-      "hospital": "화명마디튼튼재활의학과의원",
-      "title": "[북구/화명동]평일 주5일 모달알바 구인합니다.",
-      "region": "부산 북구",
-      "field": "근골격계",
-      "salary": "면접 후 결정",
-      "career": "경력",
-      "workType": "기간제·계약직",
-      "tags": [
-        "주5일"
-      ],
-      "dday": "~ 01/25(월)",
-      "date": "2026-12-28",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55934042&location=ts&searchword=%EB%AC%BC%EB%A6%AC%EC%B9%98%EB%A3%8C%EC%82%AC&searchType=search&paid_fl=n&search_uuid=9ce0ef4e-90f7-4c60-a87a-a76f5d027442"
-    },
-    {
-      "id": "saramin-3578a5eb73",
-      "source": "사람인",
-      "hospital": "화명마디튼튼재활의학과의원",
-      "title": "(화명역)(주5일)(신입환영)물리치료사 선생님 추가증원",
-      "region": "부산 북구",
-      "field": "근골격계",
-      "salary": "면접 후 결정",
-      "career": "경력무관",
-      "workType": "정규직·계약직",
-      "tags": [
-        "신입가능",
-        "주5일"
-      ],
-      "dday": "~ 01/25(월)",
-      "date": "2026-12-28",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55934038&location=ts&searchword=%EB%AC%BC%EB%A6%AC%EC%B9%98%EB%A3%8C%EC%82%AC&searchType=search&paid_fl=n&search_uuid=9ce0ef4e-90f7-4c60-a87a-a76f5d027442"
-    },
-    {
-      "id": "saramin-bbf63bac78",
-      "source": "사람인",
-      "hospital": "서창한결마취통증의학과의원",
-      "title": "서창한결마취통증의학과 1월 2,4,5,6일 물리치료사 알바 구인",
-      "region": "경남 양산시",
-      "field": "근골격계",
-      "salary": "면접 후 결정",
-      "career": "경력1년↑",
-      "workType": "아르바이트",
-      "tags": [
-        "신입가능"
-      ],
-      "dday": "채용시",
-      "date": "2026-12-28",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55934022&location=ts&searchword=%EB%AC%BC%EB%A6%AC%EC%B9%98%EB%A3%8C%EC%82%AC&searchType=search&paid_fl=n&search_uuid=9ce0ef4e-90f7-4c60-a87a-a76f5d027442"
-    },
-    {
-      "id": "saramin-569f3a4169",
-      "source": "사람인",
-      "hospital": "신통연합의원",
-      "title": "물리치료사 정규직 구인합니다.",
-      "region": "대구 동구",
-      "field": "근골격계",
-      "salary": "면접 후 결정",
-      "career": "경력무관",
-      "workType": "정규직",
-      "tags": [
-        "신입가능"
-      ],
-      "dday": "~ 01/25(월)",
-      "date": "2026-12-28",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55934009&location=ts&searchword=%EB%AC%BC%EB%A6%AC%EC%B9%98%EB%A3%8C%EC%82%AC&searchType=search&paid_fl=n&search_uuid=9ce0ef4e-90f7-4c60-a87a-a76f5d027442"
-    },
-    {
-      "id": "saramin-63f856e716",
-      "source": "사람인",
-      "hospital": "한국방문재활운동센터",
-      "title": "전국)물리치료사, 작업치료사,언어재활사 모집합니다.",
-      "region": "서울 강남구",
-      "field": "근골격계",
-      "salary": "면접 후 결정",
-      "career": "경력3년↑",
-      "workType": "프리랜서",
-      "tags": [],
-      "dday": "~ 01/25(월)",
-      "date": "2026-12-28",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55933966&location=ts&searchword=%EB%AC%BC%EB%A6%AC%EC%B9%98%EB%A3%8C%EC%82%AC&searchType=search&paid_fl=n&search_uuid=9ce0ef4e-90f7-4c60-a87a-a76f5d027442"
-    },
-    {
-      "id": "saramin-3b0c6df1da",
-      "source": "사람인",
-      "hospital": "오륙도신경외과",
-      "title": "[계약직] 부산 남구 용호동 물리치료사 기본루틴&메뉴얼 12/28~",
-      "region": "부산 남구",
-      "field": "근골격계",
-      "salary": "면접 후 결정",
-      "career": "경력무관",
-      "workType": "기간제·계약직",
-      "tags": [
-        "신입가능"
-      ],
-      "dday": "~ 01/25(월)",
-      "date": "2026-12-28",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55933931&location=ts&searchword=%EB%AC%BC%EB%A6%AC%EC%B9%98%EB%A3%8C%EC%82%AC&searchType=search&paid_fl=n&search_uuid=9ce0ef4e-90f7-4c60-a87a-a76f5d027442"
-    },
-    {
-      "id": "saramin-584daf611c",
-      "source": "사람인",
-      "hospital": "오륙도신경외과",
-      "title": "부산 남구 물리치료사 채용 공고 오륙도신경외과(정규직)",
-      "region": "부산 남구",
-      "field": "근골격계",
-      "salary": "면접 후 결정",
-      "career": "경력무관",
-      "workType": "정규직",
-      "tags": [
-        "신입가능"
-      ],
-      "dday": "~ 01/25(월)",
-      "date": "2026-12-28",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55933929&location=ts&searchword=%EB%AC%BC%EB%A6%AC%EC%B9%98%EB%A3%8C%EC%82%AC&searchType=search&paid_fl=n&search_uuid=9ce0ef4e-90f7-4c60-a87a-a76f5d027442"
-    },
-    {
-      "id": "saramin-ffd489123a",
-      "source": "사람인",
-      "hospital": "목동화이팅한의원",
-      "title": "주4, 16시퇴근)양천구 목동 한의원 간호조무사(치료실)모십니다",
-      "region": "서울 양천구",
-      "field": "근골격계",
-      "salary": "면접 후 결정",
-      "career": "경력무관",
-      "workType": "정규직·계약직",
-      "tags": [
-        "신입가능"
-      ],
-      "dday": "~ 01/24(일)",
-      "date": "2026-12-28",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55932489&location=ts&searchword=%EB%AC%BC%EB%A6%AC%EC%B9%98%EB%A3%8C%EC%82%AC&searchType=search&paid_fl=n&search_uuid=9ce0ef4e-90f7-4c60-a87a-a76f5d027442"
-    },
-    {
-      "id": "saramin-e9412b82b5",
-      "source": "사람인",
-      "hospital": "반듯한365의원",
-      "title": "[신규환영] 주 5일 / 반듯한365의원 물리치료사 구인합니다",
-      "region": "서울 강서구",
-      "field": "근골격계",
-      "salary": "면접 후 결정",
-      "career": "경력무관",
-      "workType": "무기계약직·계약직",
-      "tags": [
-        "신입가능",
-        "주5일"
-      ],
-      "dday": "~ 01/24(일)",
-      "date": "2026-12-28",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55932050&location=ts&searchword=%EB%AC%BC%EB%A6%AC%EC%B9%98%EB%A3%8C%EC%82%AC&searchType=search&paid_fl=n&search_uuid=9ce0ef4e-90f7-4c60-a87a-a76f5d027442"
-    },
-    {
-      "id": "saramin-7c4993b395",
-      "source": "사람인",
-      "hospital": "(주)다온더케어",
-      "title": "경기 고양) 다온더케어 방문 재활운동 물리/작업치료사 모집",
-      "region": "경남 창원시 의창구",
-      "field": "근골격계",
-      "salary": "면접 후 결정",
-      "career": "경력1년↑",
-      "workType": "프리랜서",
-      "tags": [],
-      "dday": "~ 02/23(화)",
-      "date": "2026-12-28",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55931975&location=ts&searchword=%EB%AC%BC%EB%A6%AC%EC%B9%98%EB%A3%8C%EC%82%AC&searchType=search&paid_fl=n&search_uuid=9ce0ef4e-90f7-4c60-a87a-a76f5d027442"
-    },
-    {
-      "id": "saramin-08d612a4a6",
-      "source": "사람인",
-      "hospital": "범어퍼스트정형외과의원",
-      "title": "[ 수성구청역 -도보3분 ]물리치료 아르바이트 하실분 구인합니다",
-      "region": "대구 수성구",
-      "field": "근골격계",
-      "salary": "면접 후 결정",
-      "career": "경력무관",
-      "workType": "계약직·아르바이트",
-      "tags": [
-        "신입가능"
-      ],
-      "dday": "~ 02/23(화)",
-      "date": "2026-12-28",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55931762&location=ts&searchword=%EB%AC%BC%EB%A6%AC%EC%B9%98%EB%A3%8C%EC%82%AC&searchType=search&paid_fl=n&search_uuid=9ce0ef4e-90f7-4c60-a87a-a76f5d027442"
-    },
-    {
-      "id": "saramin-18ab48f93c",
-      "source": "사람인",
-      "hospital": "이도한의원",
-      "title": "[서초이도한의원] 교대역 개원 멤버 간호조무사 모집",
-      "region": "서울 서초구",
-      "field": "근골격계",
-      "salary": "면접 후 결정",
-      "career": "경력무관",
-      "workType": "정규직·아르바이트",
-      "tags": [
-        "신입가능"
-      ],
-      "dday": "상시채용",
-      "date": "2026-12-28",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55930230&location=ts&searchword=%EB%AC%BC%EB%A6%AC%EC%B9%98%EB%A3%8C%EC%82%AC&searchType=search&paid_fl=n&search_uuid=9ce0ef4e-90f7-4c60-a87a-a76f5d027442"
     }
   ]
 }
